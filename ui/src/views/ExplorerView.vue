@@ -4,7 +4,7 @@ import { computed, onMounted, ref, watch } from 'vue';
 import { db, explore, equipInfoMap, metaDirs, metaSnapshot } from '../lib/data';
 import { pct, wan, heroImg } from '../lib/format';
 import XModal from '../components/XModal.vue';
-import type { ExploreFilterType, ExploreMatch, ExploreResponse, Hero } from '../types';
+import type { ExploreFilterType, ExploreMatch, ExploreResponse, ExploreUnit, Hero, Talent } from '../types';
 
 interface Cond { type: ExploreFilterType; id: string; name: string }
 
@@ -28,16 +28,18 @@ const commanderOpts = ref<{ id: string; name: string }[]>([]);
 const itemOpts = ref<{ id: string; name: string }[]>([]);
 const factionOpts = ref<string[]>([]);
 const talentOpts = ref<{ id: string; name: string }[]>([]);
+const effectOpts = ref<{ id: string; name: string }[]>([]);
 
 const equipInfo = ref<Record<string, { name: string; image?: string }>>({});
 
 onMounted(async () => {
-  const [hs, fs, ts, eqInfo] = await Promise.all([
-    db.heroes(), db.factions(), db.talents(), equipInfoMap(),
+  const [hs, fs, ts, eqInfo, effs] = await Promise.all([
+    db.heroes(), db.factions(), db.talents(), equipInfoMap(), db.effects().catch(() => [] as Talent[]),
   ]);
   heroOpts.value = hs;
   factionOpts.value = fs.map((f) => f.name);
   talentOpts.value = ts.map((t) => ({ id: String(t.id), name: t.name }));
+  effectOpts.value = effs.map((t) => ({ id: String(t.id), name: t.name }));
   equipInfo.value = eqInfo;
   itemOpts.value = Object.entries(eqInfo)
     .map(([id, v]) => ({ id, name: v.name }))
@@ -110,7 +112,6 @@ async function runQuery(p = 1) {
       exclusions: exclusions.value.map((c) => ({ type: c.type, id: c.id, switchVal: true, conditionVal: true })),
       page: p,
       pageSize: PAGE_SIZE,
-      version: 'v1',
     });
     // 数据源会以 HTTP 200 + code:42000 返回软失败（限流/异常），必须显式识别
     if (result.value.code !== 1) {
@@ -142,16 +143,21 @@ const heroNameOf = (id: string) =>
   heroOpts.value.find((h) => String(h.id) === String(id))?.name ?? `#${id}`;
 const itemNameOf = (id: string) =>
   itemOpts.value.find((x) => x.id === String(id))?.name ?? `#${id}`;
+// 聚合里的「天赋」列实际混着四类牌（cardType：effect 效果牌 / talent 天赋 / commander_skill 棋手技能 / equipment 装备）
 const talentNameOf = (r: AggRow) => {
   if (r.name) return r.name;
-  const t = talentOpts.value.find((x) => x.id === String(r.id));
-  if (t) return t.name;
+  const id = String(r.id);
+  const pool = r.cardType === 'effect' ? effectOpts.value : talentOpts.value;
+  const hit = pool.find((x) => x.id === id);
+  if (hit) return hit.name;
   // cardType=commander_skill 是棋手技能卡，不在天赋库里，用棋手名标注
   if (r.cardType === 'commander_skill') {
     const c = commanderOpts.value.find((x) => x.id === String(r.commanderId));
-    return c ? `${c.name}·技能` : `技能#${r.id}`;
+    return c ? `${c.name}·技能` : `技能#${id}`;
   }
-  return `#${r.id}`;
+  if (r.cardType === 'equipment') return itemNameOf(id);
+  // 兜底：两张牌库都查一遍
+  return effectOpts.value.find((x) => x.id === id)?.name ?? talentOpts.value.find((x) => x.id === id)?.name ?? `#${id}`;
 };
 const aggCols = computed(() => {
   const d = result.value?.data;
@@ -159,7 +165,7 @@ const aggCols = computed(() => {
   return [
     { label: '英雄', rows: (d.heroes || []).slice(0, 5) as AggRow[], nameOf: (r: AggRow) => heroNameOf(r.id) },
     { label: '装备', rows: (d.items || []).slice(0, 5) as AggRow[], nameOf: (r: AggRow) => itemNameOf(r.id) },
-    { label: '天赋', rows: (d.talents || []).slice(0, 5) as AggRow[], nameOf: talentNameOf },
+    { label: '天赋 / 效果牌', rows: (d.talents || []).slice(0, 5) as AggRow[], nameOf: talentNameOf },
   ];
 });
 const matches = computed<ExploreMatch[]>(() => result.value?.data?.matches ?? []);
@@ -184,10 +190,33 @@ function toggleMatch(i: number) { expanded.value = expanded.value === i ? null :
 watch(strengthFilter, () => { expanded.value = null; });
 const fmtNum = (n?: number) => (n == null ? '—' : n >= 10000 ? `${(n / 10000).toFixed(1)}万` : String(n));
 
-const durOf = (m: ExploreMatch) => {
-  const min = Math.floor(m.survival_duration_sec / 60);
-  return `${min}分钟`;
+// 对局有两种形状（见 types.ts ExploreMatch）：精简结构没有时长/连胜/阵营/伤害明细，有什么显示什么
+const heroInfo = (u: ExploreUnit) => heroOpts.value.find((h) => String(h.id) === String(u.hero_id));
+const metaParts = (m: ExploreMatch) => [
+  m.survival_duration_sec != null ? `${Math.floor(m.survival_duration_sec / 60)}分钟` : '',
+  m.max_win_streak != null ? `连胜 ${m.max_win_streak}` : '',
+  `总等级 ${m.total_hero_level}`,
+].filter(Boolean);
+const itemCount = (m: ExploreMatch) =>
+  m.item_names.length || (m.units || []).reduce((s, u) => s + (u.item_ids?.length || 0), 0);
+// 精简结构不带阵营：用卡牌库按英雄反查
+const factionsOf = (m: ExploreMatch) => {
+  if (m.faction_ids.length) return m.faction_ids;
+  const factionOf = (id: string) => heroOpts.value.find((h) => String(h.id) === String(id))?.faction;
+  return [...new Set(m.hero_ids.map(factionOf).filter(Boolean))] as string[];
 };
+const unitMeta = (u: ExploreUnit) => {
+  const h = heroInfo(u);
+  return [
+    u.faction || h?.faction,
+    u.cost != null ? `${u.cost}费` : h ? `${h.quality}阶` : '',
+    u.level != null ? `${u.level}级` : '',
+  ].filter(Boolean).join(' · ');
+};
+// 完整结构按伤害排，精简结构（无伤害）按等级排
+const hasDamage = (m: ExploreMatch) => (m.units || []).some((u) => u.damage != null);
+const unitsOf = (m: ExploreMatch) =>
+  [...(m.units || [])].sort((a, b) => (hasDamage(m) ? (b.damage ?? 0) - (a.damage ?? 0) : (b.level ?? 0) - (a.level ?? 0)));
 </script>
 
 <template>
@@ -309,7 +338,7 @@ const durOf = (m: ExploreMatch) => {
               <div class="row" style="gap:8px">
                 <span class="match-player">{{ m.player_name }}</span>
                 <span class="chip">{{ m.commander_name }}</span>
-                <span class="muted">{{ durOf(m) }} · 连胜 {{ m.max_win_streak }} · 总等级 {{ m.total_hero_level }}</span>
+                <span class="muted">{{ metaParts(m).join(' · ') }}</span>
               </div>
               <div class="row" style="gap:8px;margin-top:5px">
                 <span class="match-heroes">
@@ -324,7 +353,7 @@ const durOf = (m: ExploreMatch) => {
                 <span v-if="m.talent_names.length" class="muted" style="font-size:11px">
                   天赋 {{ m.talent_names.slice(0, 4).join(' / ') }}{{ m.talent_names.length > 4 ? ` 等${m.talent_names.length}个` : '' }}
                 </span>
-                <span class="muted" style="font-size:11px">装备 {{ m.item_names.length }} 件</span>
+                <span class="muted" style="font-size:11px">装备 {{ itemCount(m) }} 件</span>
               </div>
             </div>
             <span class="match-chevron" :class="{ up: expanded === i }">▾</span>
@@ -333,7 +362,7 @@ const durOf = (m: ExploreMatch) => {
           <!-- 对局明细 -->
           <div v-if="expanded === i" class="match-detail">
             <div v-if="(m.units || []).length" class="md-units">
-              <div v-for="u in [...(m.units || [])].sort((a, b) => b.damage - a.damage)" :key="u.hero_id" class="md-unit">
+              <div v-for="u in unitsOf(m)" :key="u.hero_id" class="md-unit">
                 <div class="md-hero">
                   <img :src="heroImg(u.hero_id)" :alt="u.hero_name" loading="lazy" referrerpolicy="no-referrer">
                   <div>
@@ -342,26 +371,27 @@ const durOf = (m: ExploreMatch) => {
                       <span v-if="u.is_mvp" class="chip chip-good" style="font-size:9px;padding:0 5px">MVP</span>
                       <span v-if="u.is_awakened" class="chip chip-accent" style="font-size:9px;padding:0 5px">醒</span>
                     </div>
-                    <div class="muted" style="font-size:10.5px">{{ u.faction }} · {{ u.cost }}费 · {{ u.level }}级</div>
+                    <div class="muted" style="font-size:10.5px">{{ unitMeta(u) }}</div>
                   </div>
                 </div>
                 <div class="md-eqs">
                   <img v-for="(iid, ei) in u.item_ids" :key="ei"
-                    :src="equipInfo[String(iid)]?.image" :title="equipInfo[String(iid)]?.name ?? u.item_names[ei]"
+                    :src="equipInfo[String(iid)]?.image" :title="equipInfo[String(iid)]?.name ?? u.item_names?.[ei]"
                     loading="lazy" referrerpolicy="no-referrer">
                   <span v-if="!u.item_ids.length" class="muted" style="font-size:10.5px">无装备</span>
                 </div>
-                <div class="md-nums">
+                <!-- 精简结构没有伤害明细，整块隐藏 -->
+                <div v-if="u.damage != null" class="md-nums">
                   <span>伤 <b>{{ fmtNum(u.damage) }}</b></span>
                   <span>承 <b>{{ fmtNum(u.damage_taken) }}</b></span>
-                  <span>击倒 <b>{{ u.kills }}</b></span>
+                  <span v-if="u.kills != null">击倒 <b>{{ u.kills }}</b></span>
                   <span v-if="u.healing">疗 <b>{{ fmtNum(u.healing) }}</b></span>
                 </div>
               </div>
             </div>
             <div class="md-extra">
               <span v-if="m.talent_names.length">全部天赋：{{ m.talent_names.join(' / ') }}</span>
-              <span>阵容阵营：{{ m.faction_ids.join('、') }}</span>
+              <span v-if="factionsOf(m).length">阵容阵营：{{ factionsOf(m).join('、') }}</span>
               <span>觉醒棋子 {{ m.awakened_count }} 个</span>
             </div>
           </div>

@@ -72,7 +72,7 @@ async function flush() {
 for (const [name, spec] of Object.entries(EXTRA_QUERIES)) {
   const filters = (spec.heroes || [spec.hero]).map((h) => ({ type: 'hero', id: idOf[h], switchVal: true, conditionVal: true }));
   if (spec.item) filters.push({ type: 'item', id: eqIdOf[spec.item], switchVal: true, conditionVal: true });
-  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1, version: 'v1' });
+  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1 });
   if (!j) continue;
   if (j.code !== 1) {
     console.error(`${name}: 异常 code=${j.code}`);
@@ -89,7 +89,7 @@ for (const [name, spec] of Object.entries(EXTRA_QUERIES)) {
 // 棋手单查（总局数）
 for (const [name, cid] of Object.entries(SOLO_CMDS)) {
   if (blocked) break;
-  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters: [{ type: 'commander', id: cid, switchVal: true, conditionVal: true }], exclusions: [], page: 1, pageSize: 1, version: 'v1' });
+  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters: [{ type: 'commander', id: cid, switchVal: true, conditionVal: true }], exclusions: [], page: 1, pageSize: 1 });
   if (!j || j.code !== 1) continue;
   out.commanders[name] = { base: j.data.base, total: j.data.total };
   await flush();
@@ -101,7 +101,7 @@ for (const [name, cid] of Object.entries(CMD_IDS)) {
     { type: 'commander', id: cid, switchVal: true, conditionVal: true },
     ...SKELETON.map((h) => ({ type: 'hero', id: idOf[h], switchVal: true, conditionVal: true })),
   ];
-  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1, version: 'v1' });
+  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1 });
   if (!j) continue;
   if (j.code !== 1) {
     console.error(`${name}: 异常 code=${j.code}`);

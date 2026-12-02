@@ -104,7 +104,7 @@ function copyCode() {
         <span class="ld-eq-items">
           <span v-for="(iid, i) in u.itemIds" :key="iid" class="ld-eq-item">
             <img :src="equipInfo[String(iid)]?.image" :title="equipInfo[String(iid)]?.name" loading="lazy" referrerpolicy="no-referrer">
-            {{ equipInfo[String(iid)]?.name ?? u.itemNames[i] }}
+            {{ equipInfo[String(iid)]?.name ?? u.itemNames?.[i] ?? '' }}
           </span>
         </span>
         <span class="muted" style="margin-left:auto;white-space:nowrap">三装率 {{ pct(u.threeItemRate) }} · {{ wan(u.count) }}场</span>
@@ -117,7 +117,7 @@ function copyCode() {
         <span class="ld-eq-items">
           <span v-for="(iid, i) in u.itemIds" :key="iid" class="ld-eq-item">
             <img :src="equipInfo[String(iid)]?.image" :title="equipInfo[String(iid)]?.name" loading="lazy" referrerpolicy="no-referrer">
-            {{ equipInfo[String(iid)]?.name ?? u.itemNames[i] }}
+            {{ equipInfo[String(iid)]?.name ?? u.itemNames?.[i] ?? '' }}
           </span>
         </span>
         <span class="muted" style="margin-left:auto;white-space:nowrap">登场 {{ pct(u.appearanceRate) }} · {{ wan(u.count) }}场</span>

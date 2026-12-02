@@ -19,7 +19,8 @@ ENV NODE_ENV=production \
     PORT=5177
 
 # 服务端零第三方依赖（serve/update-service/fetch-meta 全用内置模块），无需 npm install
-COPY scripts/serve.mjs scripts/update-service.mjs scripts/fetch-meta.mjs scripts/strength-survey.mjs scripts/update.sh ./scripts/
+# fetch-meta.mjs 依赖 snapshot-guard.mjs（新鲜度护栏）与 datawxq-site.mjs（补丁清单）——新增 import 时这里必须同步加
+COPY scripts/serve.mjs scripts/update-service.mjs scripts/fetch-meta.mjs scripts/snapshot-guard.mjs scripts/datawxq-site.mjs scripts/strength-survey.mjs scripts/update.sh ./scripts/
 COPY --from=build /src/dist ./dist
 
 # data/ 不打进镜像：含 API 密钥（.secrets.json）与每日快照，运行时挂载宿主机 ./data

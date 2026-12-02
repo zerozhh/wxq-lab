@@ -61,7 +61,7 @@ async function flush() {
 
 for (const [name, list] of Object.entries(COMPS)) {
   const filters = list.map((n) => ({ type: 'hero', id: idOf[n], switchVal: true, conditionVal: true })).filter((f) => f.id);
-  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1, version: 'v1' }));
+  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1 }));
   if (!j) continue;
   if (j.code !== 1) {
     console.error(`${name}: 数据源异常 code=${j.code} ${j.message || ''}`);
@@ -87,7 +87,7 @@ for (const [name, list] of Object.entries(COMPS)) {
 
 // 全局基线（无过滤），用于相对强度归一
 if (!blocked) {
-  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: 1, pageSize: 1, version: 'v1' }));
+  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: 1, pageSize: 1 }));
   if (j?.code === 1) out.global = { base: j.data.base, total: j.data.total };
 }
 
@@ -95,7 +95,7 @@ if (!blocked) {
 const pickTop = (rows, n = 6) => (rows || []).slice(0, n);
 for (const [name, id] of Object.entries(CMD_QUERIES)) {
   if (blocked) break;
-  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [{ type: 'commander', id, switchVal: true, conditionVal: true }], exclusions: [], page: 1, pageSize: 1, version: 'v1' }));
+  const j = await q(JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [{ type: 'commander', id, switchVal: true, conditionVal: true }], exclusions: [], page: 1, pageSize: 1 }));
   if (!j || j.code !== 1) continue;
   const d = j.data;
   out.commanders[name] = {

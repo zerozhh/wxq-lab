@@ -12,7 +12,7 @@ let blocked = false;
 for (let p = 1; p <= pages; p++) {
   const r = await fetch(API, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: p, pageSize: 12, version: 'v1' }),
+    body: JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: p, pageSize: 12 }),
   }).catch(() => null);
   if (!r?.ok) { console.error(`page ${p} failed`); continue; }
   const body = await r.json();

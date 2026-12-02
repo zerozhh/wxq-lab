@@ -72,6 +72,12 @@ function openCmd(name?: string) {
 }
 
 const base = computed(() => snap.value?.equipment?.data?.base);
+// 数据截止时间：趋势接口自带 endExclusive。快照过期时在页头明示（2026-09-20 → 11-28 的快照全是冻结数据却毫无提示）
+const dataAsOf = computed(() => snap.value?.trendHero?.data?.endExclusive);
+const dataAgeDays = computed(() => (dataAsOf.value != null ? Math.floor((Date.now() - dataAsOf.value) / 86400e3) : null));
+const dataStale = computed(() => dataAgeDays.value != null && dataAgeDays.value > 3);
+const dataStamp = computed(() => (dataAsOf.value != null
+  ? new Date(dataAsOf.value).toLocaleString('sv-SE', { timeZone: 'Asia/Shanghai' }).slice(5, 16) : ''));
 const topHero = computed(() => snap.value?.heroes?.data?.rows?.[0]);
 const topCmd = computed(() => snap.value?.commanders?.data?.rows?.[0]);
 const topEq = computed(() => snap.value?.equipment?.data?.rows?.[0]);
@@ -130,7 +136,10 @@ const appearOf = (id: string) =>
   <template v-else>
     <!-- 大标语 + 悬浮卡（datawxq 首页结构） -->
     <div v-if="topHero" class="statement-band">
-      <div class="kicker">WANGZHE WANXIANGQI · 近 7 天 {{ wan(base?.count) }} 场对局</div>
+      <div class="kicker">WANGZHE WANXIANGQI · 近 7 天 {{ wan(base?.count) }} 场对局<template v-if="dataStamp"> · 数据截至 {{ dataStamp }}</template></div>
+      <p v-if="dataStale" class="stale-note">
+        ⚠️ 这份数据已 {{ dataAgeDays }} 天没有更新，很可能已过时。点右上角「更新数据」，或执行 <code>git pull</code> 拉取最新快照。
+      </p>
       <p class="statement">
         <em>{{ topHeroInfo?.name ?? `#${topHero.id}` }}</em> 领跑版本，登顶率 <em>{{ pct(topHero.firstRate) }}</em>
       </p>

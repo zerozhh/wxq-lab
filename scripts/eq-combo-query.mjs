@@ -84,7 +84,7 @@ for (const [name, spec] of Object.entries(QUERIES)) {
   }
   if (spec.hero2) filters.push({ type: 'hero', id: idOf[spec.hero2], switchVal: true, conditionVal: true });
 
-  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1, version: 'v1' });
+  const j = await q({ time: 7, operator: 'AND', advancedMode: false, filters, exclusions: [], page: 1, pageSize: 1 });
   if (!j) continue;
   if (j.code !== 1) {
     console.error(`${name}: 数据源异常 code=${j.code} ${j.message || ''}`);

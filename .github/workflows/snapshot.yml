@@ -1,6 +1,8 @@
 # 每日快照采集（GitHub Actions）
-# 背景：本机 IP 被 api.datatft.com 封禁（42000），改由 Actions 机房 IP 采集并提交回仓库
+# 背景：本机 IP 曾被 api.datatft.com 限流（2026-09-20，2026-12-02 实测已解除），改由 Actions 机房 IP 采集并提交回仓库
 # 手动触发：gh workflow run daily-snapshot [-f sample_pages=30]
+# 新鲜度护栏：fetch-meta.mjs 落盘前会校验趋势截止时间与榜单是否冻结（scripts/snapshot-guard.mjs），
+#   数据源返回过期/冻结数据时本工作流直接失败，不会把旧数据当成当天快照提交
 name: daily-snapshot
 on:
   schedule:
@@ -52,5 +54,6 @@ jobs:
           git config user.email 18666086+wxq-lab-bot@users.noreply.github.com
           DATE=$(TZ=Asia/Shanghai date +%F)
           git add -f "data/meta/$DATE"
+          [ -f data/versions.json ] && git add data/versions.json   # 补丁清单（fetch-meta 发现新补丁时更新）
           git commit -m "快照 $DATE（Actions 采集）" || echo "无新数据，跳过提交"
           git push

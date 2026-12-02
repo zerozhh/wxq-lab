@@ -9,6 +9,8 @@ import type { Hero } from './types';
 const route = useRoute();
 const router = useRouter();
 const dataNote = ref('');
+const dataNoteTitle = ref('');
+const dataStale = ref(false);
 
 const groups: { sep?: boolean; items: { to: string; cn: string }[] }[] = [
   { items: [
@@ -128,7 +130,26 @@ onMounted(async () => {
   loadUpdateLog();
   try {
     const dirs: string[] = await (await fetch('/__/meta-dirs')).json();
-    if (dirs.length) dataNote.value = `快照 ${dirs[0].slice(5)}`;
+    if (dirs.length) {
+      dataNote.value = `快照 ${dirs[0].slice(5)}`;
+      // 数据截止时间取趋势接口自带的 endExclusive（新旧快照都有）。顶栏空间有限——导航在 1440 宽下刚好占满，
+      // 标签加长会把右侧导航挤掉——所以只在过期时加一个 ⚠️，详情放 title 与「版本环境」页头
+      // （2026-09-20 → 11-28 的快照全是冻结数据，界面上却只显示一个正常的日期）
+      const trend = await fetch(`/data/meta/${dirs[0]}/api/trend-hero.json`)
+        .then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      const asOf: number | undefined = trend?.data?.endExclusive;
+      if (asOf) {
+        const ageDays = Math.floor((Date.now() - asOf) / 86400e3);
+        const stamp = new Date(asOf).toLocaleString('sv-SE', { timeZone: 'Asia/Shanghai' }).slice(5, 16);
+        if (ageDays > 3) {
+          dataStale.value = true;
+          dataNote.value += ' ⚠️';
+          dataNoteTitle.value = `⚠️ 数据截至 ${stamp}（北京时间），已 ${ageDays} 天未更新，很可能已过时`;
+        } else {
+          dataNoteTitle.value = `数据截至 ${stamp}（北京时间）`;
+        }
+      }
+    }
   } catch { /* 静态预览时无此端点 */ }
 });
 onBeforeUnmount(() => document.removeEventListener('click', onDocClick));
@@ -156,7 +177,7 @@ onBeforeUnmount(() => document.removeEventListener('click', onDocClick));
       </nav>
 
       <div class="topbar-right">
-        <span class="snap-chip">{{ dataNote }}</span>
+        <span class="snap-chip" :class="{ warn: dataStale }" :title="dataNoteTitle">{{ dataNote }}</span>
         <button
           class="btn btn-sm btn-accent" :disabled="updating"
           title="拉取今日快照（万象棋大数据），完成后显示与上一份的对比"

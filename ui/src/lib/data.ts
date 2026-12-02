@@ -1,8 +1,8 @@
 // data.ts — 数据加载（fetch + 内存缓存）
 import type {
   Hero, Commander, Equipment, Talent, Faction,
-  RankingResponse, TrendResponse, LineupsResponse, MetaSnapshot,
-  EquipmentFitResponse, ExploreBody, ExploreResponse,
+  RankingResponse, TrendResponse, LineupsResponse, Lineup, MetaSnapshot,
+  EquipmentFitResponse, ExploreBody, ExploreResponse, ExploreMatch,
 } from '../types';
 
 const cache = new Map<string, Promise<unknown>>();
@@ -39,6 +39,7 @@ export const db = {
   equipment: () => j<Equipment[]>('/data/equipment.json'),
   equipmentDetails: () => j<Equipment[]>('/data/equipment-details.json'),
   talents: () => j<Talent[]>('/data/talents.json'),
+  effects: () => j<Talent[]>('/data/effects.json'), // 效果牌：结构与天赋相同（data/effects.json）
   factions: () => j<Faction[]>('/data/factions.json'),
 };
 
@@ -66,9 +67,25 @@ export async function equipmentFitSnapshot(): Promise<EquipmentFitResponse | nul
   return null;
 }
 
+// 对局数组字段统一补齐：精简结构不带 hero_ids / hero_names / faction_ids / item_names，英雄信息只在 units 里
+// （页面曾直接对 hero_ids 做 .slice，无条件查询一打开就报错）
+function normalizeMatch(m: ExploreMatch): ExploreMatch {
+  const units = m.units ?? [];
+  return {
+    ...m,
+    hero_ids: m.hero_ids ?? units.map((u) => u.hero_id),
+    hero_names: m.hero_names ?? units.map((u) => u.hero_name),
+    faction_ids: m.faction_ids ?? [],
+    item_names: m.item_names ?? [],
+    talent_names: m.talent_names ?? [],
+  };
+}
+
 // 对局检索：按英雄/棋手/装备/阵营/天赋筛选真实对局（POST /wzwxq/explore，经代理）
-export function explore(body: ExploreBody): Promise<ExploreResponse> {
-  return post<ExploreResponse>('/api/datatft/explore', body);
+// 请求不要带 version（写死版本号会拿到已结束补丁的数据，2026-11-29 起直接报 42000）
+export async function explore(body: ExploreBody): Promise<ExploreResponse> {
+  const res = await post<ExploreResponse>('/api/datatft/explore', body);
+  return res?.data ? { ...res, data: { ...res.data, matches: (res.data.matches ?? []).map(normalizeMatch) } } : res;
 }
 
 // 装备 id → 名称映射（基础装备 + 详情里的成装预览合并）
@@ -105,14 +122,36 @@ export async function equipInfoMap(): Promise<Record<string, { name: string; ima
   return info;
 }
 
+// datawxq 自 2026-09-25 起不再返回 recommendedUnits[].heroName 与 coreHeroes[].name（只剩 id），
+// 阵容卡因此只显示头像不显示名字。响应自带的 heroes[{id,name}] 覆盖阵容内全部英雄，
+// 在加载层统一把名字补回来，组件层无需各自兜底；本地卡牌库作最后兜底。
+function fillLineupNames(l: Lineup, fallback: Record<string, string>): Lineup {
+  const nameOf = new Map<string, string>();
+  for (const h of l.heroes ?? []) if (h.name) nameOf.set(String(h.id), h.name);
+  for (const u of l.recommendedUnits ?? []) if (u.heroName) nameOf.set(String(u.heroId), u.heroName);
+  for (const h of l.coreHeroes ?? []) if (typeof h !== 'string' && h.name) nameOf.set(String(h.id), h.name);
+  const name = (id: string | undefined) => nameOf.get(String(id)) ?? fallback[String(id)] ?? '';
+  return {
+    ...l,
+    coreHeroes: (l.coreHeroes ?? []).map((h) => (typeof h === 'string' ? h : { ...h, name: h.name || name(h.id) })),
+    recommendedUnits: (l.recommendedUnits ?? []).map((u) => ({ ...u, heroName: u.heroName || name(u.heroId) })),
+  };
+}
+
 export async function metaSnapshot(date: string): Promise<MetaSnapshot> {
   const base = `/data/meta/${date}/api`;
-  const [heroes, commanders, equipment, lineups, trendHero] = await Promise.all([
+  const [heroes, commanders, equipment, lineups, trendHero, heroDb] = await Promise.all([
     j<RankingResponse>(`${base}/heroes.json`),
     j<RankingResponse>(`${base}/commanders.json`),
     j<RankingResponse>(`${base}/equipment.json`),
     j<LineupsResponse>(`${base}/lineups.json`),
     j<TrendResponse>(`${base}/trend-hero.json`).catch(() => null),
+    db.heroes().catch(() => [] as Hero[]),
   ]);
-  return { date, heroes, commanders, equipment, lineups, trendHero };
+  const heroNames = Object.fromEntries(heroDb.map((h) => [String(h.id), h.name]));
+  const named: LineupsResponse = {
+    ...lineups,
+    data: { ...lineups.data, lineups: (lineups.data?.lineups ?? []).map((l) => fillLineupNames(l, heroNames)) },
+  };
+  return { date, heroes, commanders, equipment, lineups: named, trendHero };
 }

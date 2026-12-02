@@ -140,6 +140,7 @@ export interface TrendResponse {
   code: number;
   data: {
     bucketHours: number;
+    endExclusive?: number; // 趋势数据的截止时间（毫秒）：判断快照是否过期的依据
     timestamps: number[];
     units: Record<string, TrendUnit>;
   };
@@ -149,7 +150,7 @@ export interface LineupUnit {
   heroId: string;
   heroName: string;
   itemIds: string[];
-  itemNames: string[];
+  itemNames?: string[]; // 2026-09-25 起接口不再返回；装备名按 id 用 equipInfoMap() 解析
   appearanceRate: number;
   awakenedRate: number;
   threeItemRate?: number;
@@ -162,7 +163,7 @@ export interface Lineup {
   lineupSize?: number;
   commanders: { name: string; avatar?: string }[];
   coreHeroes: (string | { name: string; id: string })[];
-  heroes?: string[];
+  heroes?: { id: string; name: string }[]; // 阵容内全部英雄：heroId → name 的权威来源（metaSnapshot 用它补全名字）
   recommendedUnits: LineupUnit[];
   count: number;
   firstRate: number;
@@ -223,7 +224,7 @@ export interface ExploreBody {
   exclusions: ExploreFilter[];
   page: number;
   pageSize: number;
-  version: string;
+  // 不要传 version：数据站按补丁版本分库，不传 = 最新版本；写死版本号会拿到已结束补丁的旧数据
 }
 
 export interface ExploreAggRow {
@@ -238,21 +239,23 @@ export interface ExploreAggRow {
   commanderId?: string;
 }
 
+// 对局有两种形状：完整结构（hero_ids/阵营/伤害明细/时长/连胜齐全）与精简结构（2026-09 下旬起无条件查询默认返回：
+// 英雄信息只在 units 里，无伤害明细）。数组字段由 lib/data.ts 的 explore() 统一补齐，数值字段可能缺失。
 export interface ExploreUnit {
   hero_id: string;
   hero_name: string;
-  faction: string;
-  cost: number;
+  faction?: string;         // 精简结构不带，用卡牌库按 hero_id 反查
+  cost?: number;
   level: number;
-  is_awakened: boolean;
-  is_mvp: boolean;
-  kills: number;
-  damage: number;
-  damage_taken: number;
-  healing: number;
+  is_awakened?: boolean;
+  is_mvp?: boolean;
+  kills?: number;
+  damage?: number;
+  damage_taken?: number;
+  healing?: number;
   item_ids: string[];
-  item_names: string[];
-  items_count: number;
+  item_names?: string[];
+  items_count?: number;
 }
 
 export interface ExploreMatch {
@@ -264,13 +267,13 @@ export interface ExploreMatch {
   faction_ids: string[];
   talent_names: string[];
   item_names: string[];
-  team_damage: number;
-  max_win_streak: number;
+  team_damage?: number;
+  max_win_streak?: number;
   total_hero_level: number;
   awakened_count: number;
-  survival_duration_sec: number;
+  survival_duration_sec?: number;
   game_time: number;
-  lineup_size: number;
+  lineup_size?: number;
   units?: ExploreUnit[];
 }
 

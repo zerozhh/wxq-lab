@@ -80,7 +80,12 @@ function rankDiff(prevRows, nextRows, nameOf, topN = 5) {
 }
 
 function lineupTitle(l) {
-  return (l.coreHeroes || []).slice(0, 3).map((h) => (typeof h === 'string' ? h : h.name)).join(' ') || '热门构型';
+  // 接口自 2026-09-25 起只给英雄 id（不带 name）：用响应自带的 heroes[{id,name}] 解析
+  const nameOf = new Map((l.heroes || []).map((h) => [String(h.id), h.name]));
+  const ids = l.recommendedUnits?.length
+    ? l.recommendedUnits.map((u) => u.heroId)
+    : (l.coreHeroes || []).map((h) => (typeof h === 'string' ? h : h.id));
+  return ids.slice(0, 3).map((id) => nameOf.get(String(id)) || String(id)).join(' ') || '热门构型';
 }
 function lineupDiff(prev, next, topN = 5) {
   const pl = prev?.data?.lineups || [], nl = next?.data?.lineups || [];
@@ -217,6 +222,21 @@ export async function buildCoachContext() {
   const lines = [];
   const base = heroes?.data?.base;
   lines.push(`样本 ${wanN(base?.count)} 场对局（近7天），全场平均名次 ${base?.avgPlacement?.toFixed(2) ?? '—'}`);
+  // 数据新鲜度：让教练知道手里的数据截至何时；过旧时明确要求模型向用户说明，不要把它当当前版本
+  // （2026-09-20 → 11-28 的快照全是冻结旧数据，教练却在按「最新快照」的口径引用）
+  const provenance = await readJson(path.join(META_DIR, date, 'source.json'));
+  const trend = await readJson(api('trend-hero.json'));
+  const dataAsOf = provenance?.dataAsOf ?? trend?.data?.endExclusive ?? null;
+  if (dataAsOf == null) {
+    lines.push('⚠️ 无法判断这份数据的截止时间：涉及具体数值时必须向用户说明「本地数据可能过时」');
+  } else {
+    const asOf = new Date(dataAsOf).toLocaleString('sv-SE', { timeZone: 'Asia/Shanghai' });
+    const ageDays = Math.floor((Date.now() - dataAsOf) / 86400e3);
+    lines.push(`数据截至 ${asOf}（北京时间）${provenance?.patch?.label ? `，补丁 ${provenance.patch.label}` : ''}`);
+    if (ageDays > 3) {
+      lines.push(`⚠️ 这份数据已距今 ${ageDays} 天，很可能已过时：涉及具体数值时必须先向用户说明数据截止时间，不要当作当前版本环境`);
+    }
+  }
   const hr = heroes?.data?.rows || [];
   lines.push('【英雄榜前12（登顶率/前三率/平均名次/平均等级/样本）】');
   for (const r of hr.slice(0, 12)) {
@@ -233,7 +253,13 @@ export async function buildCoachContext() {
   }
   lines.push('【热门阵容前4（登顶率/样本）】');
   for (const l of (lineups?.data?.lineups || []).slice(0, 4)) {
-    const title = (l.coreHeroes || []).slice(0, 3).map((h) => (typeof h === 'string' ? h : h.name)).join('·');
+    // 接口自 2026-09-25 起只给英雄 id（不带 name）：响应自带的 heroes[{id,name}] → 本地卡牌库，逐级兜底
+    const nameOf = new Map((l.heroes || []).map((h) => [String(h.id), h.name]));
+    const title = (l.recommendedUnits?.length ? l.recommendedUnits : l.coreHeroes || [])
+      .slice(0, 4)
+      .map((u) => nameOf.get(String(u.heroId ?? u.id)) || n.heroNames[String(u.heroId ?? u.id)])
+      .filter(Boolean)
+      .join('·');
     lines.push(`- ${title || '构型'}：登顶${pctS(l.firstRate)} 前三${pctS(l.top3Rate)} ${wanN(l.count)}场`);
   }
   return { date, text: lines.join('\n'), count: base?.count ?? 0 };

@@ -4,7 +4,9 @@
  * 用法: node scripts/explore-sample.mjs [页数=30]
  * 输出: data/meta/<今日>/explore-sample.json
  *
- * 礼貌约束：页间 sleep 1.5s；遇 42000 立即中止（数据源会封 IP）
+ * 礼貌约束：页间 sleep 1.5s；遇 42000 立即中止
+ *   42000 两种文案：「系统异常」= 限流（IP 级，等几小时）；「该版本数据暂无」= 请求带了失效的 version（本脚本不传 version）
+ *   请求不要带 version：数据站按补丁版本分库，写死版本号会一直采到旧补丁的对局
  */
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -24,7 +26,7 @@ for (let p = 1; p <= PAGES; p++) {
   const r = await fetch(API, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'User-Agent': 'wxq-lab/1.0 (research sample)' },
-    body: JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: p, pageSize: 12, version: 'v1' }),
+    body: JSON.stringify({ time: 7, operator: 'AND', advancedMode: false, filters: [], exclusions: [], page: p, pageSize: 12 }),
     signal: AbortSignal.timeout(20000),
   }).catch(() => null);
   if (!r?.ok) { console.error(`page ${p}: HTTP ${r?.status ?? 'network'}`); continue; }
@@ -38,7 +40,9 @@ for (let p = 1; p <= PAGES; p++) {
     matches.push({
       placement: m.placement,
       commander: m.commander_name,
-      heroIds: m.hero_ids, heroNames: m.hero_names,
+      // 精简结构不带 hero_ids / hero_names：从 units 兜底
+      heroIds: m.hero_ids || (m.units || []).map((u) => u.hero_id),
+      heroNames: m.hero_names || (m.units || []).map((u) => u.hero_name),
       factions: m.faction_ids,
       talents: m.talent_names,
       totalLevel: m.total_hero_level,
@@ -60,7 +64,7 @@ for (let p = 1; p <= PAGES; p++) {
 }
 
 if (blocked) {
-  console.error('[x] 数据源 42000：Actions 出口 IP 也被限制，采样中止');
+  console.error('[x] 数据源返回 42000，采样中止（「系统异常」= IP 被限流；其它文案 = 请求本身有问题，见上方 message）');
   process.exit(1);
 }
 
