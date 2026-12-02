@@ -23,7 +23,7 @@
   "note": null,
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  },
  {
   "name": "逐鹿",
@@ -49,7 +49,7 @@
   "note": null,
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  },
  {
   "name": "日落海",
@@ -72,7 +72,7 @@
   "note": null,
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  },
  {
   "name": "三分之地",
@@ -95,7 +95,7 @@
   "note": null,
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  },
  {
   "name": "无阵营",
@@ -119,7 +119,7 @@
   "note": "不依赖阵营羁绊",
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  },
  {
   "name": "大河流域",
@@ -142,6 +142,6 @@
   "note": null,
   "source": "由 heroes.json 派生",
   "verified": true,
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-02"
  }
 ]

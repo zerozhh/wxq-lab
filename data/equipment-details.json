@@ -2,6 +2,7 @@
  {
   "id": 643100,
   "name": "风暴巨剑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -87,6 +88,7 @@
  {
   "id": 643800,
   "name": "圣者法典",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -172,6 +174,7 @@
  {
   "id": 643700,
   "name": "雷鸣刃",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -241,7 +244,7 @@
     "name": "魔律之刃",
     "type": 5,
     "quality": 2,
-    "description": "唯一。释放技能时，35%概率重复释放一次。每有7级，额外提升1%概率。",
+    "description": "唯一。释放技能时，35%概率重复释放一次。每有7级，额外提升1%概率。近战英雄总上限70%。",
     "image": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
     "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643705/card.png"
    }
@@ -257,6 +260,7 @@
  {
   "id": 643600,
   "name": "守护者之铠",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -299,7 +303,7 @@
     "name": "不祥征兆",
     "type": 5,
     "quality": 2,
-    "description": "唯一。战斗前15秒，格挡50%普通攻击伤害，若攻击者攻速高于1.5，则格挡70%普通攻击伤害。",
+    "description": "唯一。战斗前15秒，格挡50%普通攻击伤害，若攻击者攻速不低于1.5，则格挡70%普通攻击伤害。",
     "image": "https://static.datatft.com/wxq/wxq-database/equipments/643601/icon.png",
     "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643601/card.png"
    },
@@ -342,6 +346,7 @@
  {
   "id": 643500,
   "name": "力量腰带",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -411,7 +416,7 @@
     "name": "红莲炎甲",
     "type": 5,
     "quality": 2,
-    "description": "唯一。每2秒对周围1格敌人造成20（+5%穿戴者最大生命值）点法术伤害，并降低目标50%生命恢复和吸血效果，持续3秒。",
+    "description": "唯一。每2秒对周围1格敌人造成20（+5%穿戴者最大生命值）点法术伤害，并降低目标50%生命恢复和护盾效果，持续3秒。",
     "image": "https://static.datatft.com/wxq/wxq-database/equipments/643504/icon.png",
     "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643504/card.png"
    }
@@ -427,6 +432,7 @@
  {
   "id": 643400,
   "name": "破碎圣杯",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -512,6 +518,7 @@
  {
   "id": 643300,
   "name": "速击之枪",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -581,7 +588,7 @@
     "name": "日渊",
     "type": 5,
     "quality": 2,
-    "description": "唯一，限定远程英雄。普通攻击会释放飞箭，对生命值最低的2名敌人造成45%物理攻击力的物理伤害。",
+    "description": "唯一，限定远程英雄。普通攻击会释放飞箭，对生命值最低的2名敌人造成55%物理攻击力的物理伤害。",
     "image": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
     "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641015/card.png"
    }
@@ -597,6 +604,7 @@
  {
   "id": 643200,
   "name": "大棒",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 1,
@@ -682,6 +690,7 @@
  {
   "id": 643503,
   "name": "魔女斗篷",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -740,6 +749,7 @@
  {
   "id": 643602,
   "name": "极寒风暴",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -798,6 +808,7 @@
  {
   "id": 643805,
   "name": "御灵之纱",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -856,6 +867,7 @@
  {
   "id": 643804,
   "name": "生命魔典",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -914,6 +926,7 @@
  {
   "id": 643803,
   "name": "炽热支配者",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -972,6 +985,7 @@
  {
   "id": 643802,
   "name": "贤者之书",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1028,8 +1042,68 @@
   }
  },
  {
+  "id": 643705,
+  "name": "魔律之刃",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。释放技能时，35%概率重复释放一次。每有7级，额外提升1%概率。近战英雄总上限70%。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643705/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643700,
+    "name": "雷鸣刃",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643700/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643700/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
   "id": 643304,
   "name": "铸梦·逐风",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1088,6 +1162,7 @@
  {
   "id": 643103,
   "name": "无尽巨剑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1146,6 +1221,7 @@
  {
   "id": 643104,
   "name": "制裁之剑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1204,6 +1280,7 @@
  {
   "id": 643105,
   "name": "纯净苍穹",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1260,14 +1337,15 @@
   }
  },
  {
-  "id": 643705,
-  "name": "魔律之刃",
+  "id": 643704,
+  "name": "红魔",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。释放技能时，35%概率重复释放一次。每有7级，额外提升1%概率。",
+  "description": "唯一。周围1格没有友军时，获得25%伤害加成。每承受3%最大生命值的伤害，获得1%伤害加成，上限100%。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -1280,12 +1358,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643705/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643704/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643705/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -1320,6 +1398,7 @@
  {
   "id": 643202,
   "name": "虚无法杖",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1378,6 +1457,7 @@
  {
   "id": 643205,
   "name": "寒霜侵袭",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1436,6 +1516,7 @@
  {
   "id": 643208,
   "name": "自然法杖",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1494,6 +1575,7 @@
  {
   "id": 643207,
   "name": "金色圣剑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1550,298 +1632,9 @@
   }
  },
  {
-  "id": 643704,
-  "name": "红魔",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。周围1格没有友军时，获得25%伤害加成。每承受3%最大生命值的伤害，获得1%伤害加成，上限100%。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643704/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643704/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643700,
-    "name": "雷鸣刃",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643700/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643700/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
-  "id": 643301,
-  "name": "影牙",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "攻击速度+50%。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643301/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643300,
-    "name": "速击之枪",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 1,
-   "equipTypeName": "物理装备"
-  }
- },
- {
-  "id": 643302,
-  "name": "破晓",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "每次普通攻击降低目标3点物防，持续5秒。目标物防首次降为0时，附加1次目标15%最大生命值的物理伤害。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643302/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643300,
-    "name": "速击之枪",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 1,
-   "equipTypeName": "物理装备"
-  }
- },
- {
-  "id": 641010,
-  "name": "凝渊",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。暴击率+20%。每次受击时提升1%暴击率，暴击率达到100%时提升100%移动速度。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641010/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643300,
-    "name": "速击之枪",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
-  "id": 641015,
-  "name": "日渊",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一，限定远程英雄。普通攻击会释放飞箭，对生命值最低的2名敌人造成45%物理攻击力的物理伤害。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641015/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643300,
-    "name": "速击之枪",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 1,
-   "equipTypeName": "物理装备"
-  }
- },
- {
   "id": 643703,
   "name": "名刀·司命",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1907,8 +1700,304 @@
   }
  },
  {
+  "id": 643301,
+  "name": "影牙",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "攻击速度+50%。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643301/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643301/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643300,
+    "name": "速击之枪",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 1,
+   "equipTypeName": "物理装备"
+  }
+ },
+ {
+  "id": 643302,
+  "name": "破晓",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "每次普通攻击降低目标3点物防，持续5秒。目标物防首次降为0时，附加1次目标15%最大生命值的物理伤害。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643302/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643302/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643300,
+    "name": "速击之枪",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 1,
+   "equipTypeName": "物理装备"
+  }
+ },
+ {
+  "id": 641010,
+  "name": "凝渊",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。暴击率+20%。每次受击时提升1%暴击率，暴击率达到100%时提升100%移动速度。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641010/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641010/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643300,
+    "name": "速击之枪",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 641015,
+  "name": "日渊",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一，限定远程英雄。普通攻击会释放飞箭，对生命值最低的2名敌人造成55%物理攻击力的物理伤害。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641015/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641015/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643300,
+    "name": "速击之枪",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643300/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643300/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 1,
+   "equipTypeName": "物理装备"
+  }
+ },
+ {
+  "id": 643702,
+  "name": "冥王",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 2,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。穿戴者周围1格每有1个敌方单位，获得10点物理防御和15%基础物理攻击力。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643702/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 643700,
+    "name": "雷鸣刃",
+    "type": 5,
+    "quality": 1,
+    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643700/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643700/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
+   "equipTypeID": 1,
+   "equipTypeName": "物理装备"
+  }
+ },
+ {
   "id": 643401,
   "name": "痛苦面具",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -1967,6 +2056,7 @@
  {
   "id": 643402,
   "name": "法源之杯",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2025,6 +2115,7 @@
  {
   "id": 643403,
   "name": "破茧之衣",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2083,6 +2174,7 @@
  {
   "id": 643404,
   "name": "聚灵水晶",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2139,14 +2231,15 @@
   }
  },
  {
-  "id": 643702,
-  "name": "冥王",
+  "id": 643603,
+  "name": "近卫荣耀",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。穿戴者周围1格每有1个敌方单位，获得10点物理防御和15%基础物理攻击力。",
+  "description": "唯一。战斗开始时，周围1格己方单位获得10点物理和法术防御，穿戴者获得双倍效果，不可叠加。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -2159,12 +2252,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643702/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643603/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643702/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -2180,25 +2273,26 @@
   "previewCards": [],
   "sourceCards": [
    {
-    "id": 643700,
-    "name": "雷鸣刃",
+    "id": 643600,
+    "name": "守护者之铠",
     "type": 5,
     "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件输出型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643700/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643700/card.png"
+    "description": "穿戴给英雄，可以铸造成1件防御型普通装备。",
+    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643600/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643600/card.png"
    }
   ],
   "detail": {
    "atlasSubType": 4,
    "atlasSubTypeName": "普通装备",
-   "equipTypeID": 1,
-   "equipTypeName": "物理装备"
+   "equipTypeID": 7,
+   "equipTypeName": "防御装备"
   }
  },
  {
   "id": 643501,
   "name": "霸者重铠",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2257,6 +2351,7 @@
  {
   "id": 643502,
   "name": "不死鸟之眼",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2315,6 +2410,7 @@
  {
   "id": 643604,
   "name": "反伤重甲",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
@@ -2373,12 +2469,13 @@
  {
   "id": 643504,
   "name": "红莲炎甲",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。每2秒对周围1格敌人造成20（+5%穿戴者最大生命值）点法术伤害，并降低目标50%生命恢复和吸血效果，持续3秒。",
+  "description": "唯一。每2秒对周围1格敌人造成20（+5%穿戴者最大生命值）点法术伤害，并降低目标50%生命恢复和护盾效果，持续3秒。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -2429,72 +2526,15 @@
   }
  },
  {
-  "id": 643603,
-  "name": "近卫荣耀",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 2,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。战斗开始时，周围1格己方单位获得10点物理和法术防御，穿戴者获得双倍效果，不可叠加。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643603/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q2-r0-g2.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643603/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 643600,
-    "name": "守护者之铠",
-    "type": 5,
-    "quality": 1,
-    "description": "穿戴给英雄，可以铸造成1件防御型普通装备。",
-    "image": "https://static.datatft.com/wxq/wxq-database/equipments/643600/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643600/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 4,
-   "atlasSubTypeName": "普通装备",
-   "equipTypeID": 7,
-   "equipTypeName": "防御装备"
-  }
- },
- {
   "id": 643601,
   "name": "不祥征兆",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 2,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。战斗前15秒，格挡50%普通攻击伤害，若攻击者攻速高于1.5，则格挡70%普通攻击伤害。",
+  "description": "唯一。战斗前15秒，格挡50%普通攻击伤害，若攻击者攻速不低于1.5，则格挡70%普通攻击伤害。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -2545,14 +2585,15 @@
   }
  },
  {
-  "id": 644103,
-  "name": "断念",
+  "id": 644104,
+  "name": "法潮灵杖",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。造成伤害时，本场战斗降低敌方单位20%最大生命值上限（不可叠加）。",
+  "description": "唯一。法术攻击力+25%。战斗开始，会获得左右1格的英雄的100%法术攻击力。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -2565,12 +2606,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644103/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644104/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -2586,13 +2627,13 @@
   "previewCards": [],
   "sourceCards": [
    {
-    "id": 646003,
-    "name": "断念",
+    "id": 646004,
+    "name": "法潮灵杖",
     "type": 6,
     "quality": 2,
-    "description": "获得断念：造成伤害时降低敌方最大生命值。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646003/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646003/card.png"
+    "description": "获得法潮灵杖：获取左右1格英雄法术攻击力。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646004/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646004/card.png"
    }
   ],
   "detail": {
@@ -2605,6 +2646,7 @@
  {
   "id": 641006,
   "name": "鼓舞之戒",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -2663,6 +2705,7 @@
  {
   "id": 643206,
   "name": "梦魇之牙",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -2721,12 +2764,13 @@
  {
   "id": 6363182,
   "name": "三分旗帜",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "仅三分英雄穿戴。将造成伤害的30%转化为治疗量，平摊给所有三分英雄。",
+  "description": "仅三分英雄穿戴。将造成伤害的40%转化为治疗量，平摊给所有【三分】英雄。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -2767,8 +2811,68 @@
   }
  },
  {
+  "id": 644112,
+  "name": "强敌克星",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。造成伤害的15%转化为真实伤害。对目标每普通攻击4次，会眩晕目标1秒。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644112/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644112/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644112/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644112/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646012,
+    "name": "强敌克星",
+    "type": 6,
+    "quality": 3,
+    "description": "获得强敌克星：造成真实伤害，每普攻4次眩晕敌人。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646012/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646012/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
   "id": 644111,
   "name": "怒神项链",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -2827,6 +2931,7 @@
  {
   "id": 644110,
   "name": "魂灭灵冠",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -2885,6 +2990,7 @@
  {
   "id": 644109,
   "name": "灵泉项链",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -2941,298 +3047,9 @@
   }
  },
  {
-  "id": 644107,
-  "name": "魂祭绝刃",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 3,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。攻击速度+50%，物理和法术吸血+30%。战斗开始时，扣除50%最大生命值。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644107/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 646007,
-    "name": "魂祭绝刃",
-    "type": 6,
-    "quality": 3,
-    "description": "获得魂祭绝刃：增加攻速与吸血，但每次战斗以50%生命值开始。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646007/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646007/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 15,
-   "atlasSubTypeName": "天赋装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
-  "id": 644102,
-  "name": "破阵战芒",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 3,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。仅1-3阶英雄可穿戴。战斗开始时，获得等级×1%的伤害加成和攻速，上限50%。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644102/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 646002,
-    "name": "破阵战芒",
-    "type": 6,
-    "quality": 2,
-    "description": "获得破阵战芒：增加攻速及伤害提升（1-3阶英雄限定）。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646002/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646002/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 15,
-   "atlasSubTypeName": "天赋装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
-  "id": 644104,
-  "name": "法潮灵杖",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 3,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。法术攻击力+25%。战斗开始，会获得左右1格的英雄的100%法术攻击力。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644104/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644104/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 646004,
-    "name": "法潮灵杖",
-    "type": 6,
-    "quality": 2,
-    "description": "获得法潮灵杖：获取左右1格英雄法术攻击力。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646004/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646004/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 15,
-   "atlasSubTypeName": "天赋装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
-  "id": 643303,
-  "name": "末世",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 3,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。普通攻击会减少目标2%最大生命值并恢复等量生命值。穿戴者为近战英雄时，效果翻倍。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643303/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 646017,
-    "name": "末世",
-    "type": 6,
-    "quality": 3,
-    "description": "获得末世：普通攻击偷取敌方生命值。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646017/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646017/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 15,
-   "atlasSubTypeName": "天赋装备",
-   "equipTypeID": 1,
-   "equipTypeName": "物理装备"
-  }
- },
- {
-  "id": 644106,
-  "name": "光辉圣铠",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 3,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一。每秒恢复50+4%最大生命值。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644106/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [
-   {
-    "id": 646006,
-    "name": "光辉圣铠",
-    "type": 6,
-    "quality": 3,
-    "description": "获得光辉圣铠：每秒获得生命恢复。",
-    "image": "https://static.datatft.com/wxq/wxq-database/talents/646006/icon.png",
-    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646006/card.png"
-   }
-  ],
-  "detail": {
-   "atlasSubType": 15,
-   "atlasSubTypeName": "天赋装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
   "id": 644105,
   "name": "护命灵珠",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -3289,8 +3106,304 @@
   }
  },
  {
+  "id": 644103,
+  "name": "断念",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。造成伤害时，本场战斗降低敌方单位20%最大生命值上限（不可叠加）。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644103/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644103/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646003,
+    "name": "断念",
+    "type": 6,
+    "quality": 2,
+    "description": "获得断念：造成伤害时降低敌方最大生命值。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646003/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646003/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 643303,
+  "name": "末世",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。普通攻击会减少目标2%最大生命值并恢复等量生命值。穿戴者为近战英雄时，效果翻倍。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/643303/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/643303/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646017,
+    "name": "末世",
+    "type": 6,
+    "quality": 3,
+    "description": "获得末世：普通攻击偷取敌方生命值。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646017/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646017/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 1,
+   "equipTypeName": "物理装备"
+  }
+ },
+ {
+  "id": 644108,
+  "name": "根源之力",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。每4秒对生命值最低的敌方单位造成600%法术攻击力的法术伤害。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644108/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644108/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644108/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644108/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646008,
+    "name": "根源之力",
+    "type": 6,
+    "quality": 3,
+    "description": "获得根源之力：对敌方血量最少的单位造成法术伤害。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646008/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646008/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 644107,
+  "name": "魂祭绝刃",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。攻击速度+50%，物理和法术吸血+30%。战斗开始时，扣除50%最大生命值。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644107/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644107/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646007,
+    "name": "魂祭绝刃",
+    "type": 6,
+    "quality": 3,
+    "description": "获得魂祭绝刃：增加攻速与吸血，但每次战斗以50%生命值开始。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646007/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646007/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 641023,
+  "name": "不屈意志",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。战斗开始及之后每3秒获得场上友军穿戴不屈意志数量x2的临时等级。阵亡时，将自身等级的30%平均分配给穿戴不屈意志的友军。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641023/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 636202,
+    "name": "以物易物",
+    "type": 6,
+    "quality": 2,
+    "description": "每出售3张古币牌，获得1张不屈意志。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/636202/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/636202/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
   "id": 644004,
   "name": "灵泉法杖",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -3349,6 +3462,7 @@
  {
   "id": 644101,
   "name": "破妄之刃",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
@@ -3405,14 +3519,15 @@
   }
  },
  {
-  "id": 641023,
-  "name": "不屈意志",
+  "id": 644102,
+  "name": "破阵战芒",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 3,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。战斗开始及之后每3秒获得场上友军穿戴不屈意志数量x2的临时等级。阵亡时，将自身等级的30%平均分配给穿戴不屈意志的友军。",
+  "description": "唯一。仅1-3阶英雄可穿戴。战斗开始时，获得等级×1%的伤害加成和攻速，上限50%。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -3425,12 +3540,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641023/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644102/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641023/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644102/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -3444,7 +3559,76 @@
    "unlockScore": null
   },
   "previewCards": [],
-  "sourceCards": [],
+  "sourceCards": [
+   {
+    "id": 646002,
+    "name": "破阵战芒",
+    "type": 6,
+    "quality": 2,
+    "description": "获得破阵战芒：增加攻速及伤害提升（1-3阶英雄限定）。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646002/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646002/card.png"
+   }
+  ],
+  "detail": {
+   "atlasSubType": 15,
+   "atlasSubTypeName": "天赋装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 644106,
+  "name": "光辉圣铠",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 3,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。每秒恢复50+4%最大生命值。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644106/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/talents/q3-r0-g5.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644106/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [
+   {
+    "id": 646006,
+    "name": "光辉圣铠",
+    "type": 6,
+    "quality": 3,
+    "description": "获得光辉圣铠：每秒获得生命恢复。",
+    "image": "https://static.datatft.com/wxq/wxq-database/talents/646006/icon.png",
+    "cardImage": "https://static.datatft.com/wxq/wxq-database/talents/646006/card.png"
+   }
+  ],
   "detail": {
    "atlasSubType": 15,
    "atlasSubTypeName": "天赋装备",
@@ -3455,6 +3639,7 @@
  {
   "id": 641001,
   "name": "学识宝石",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3501,14 +3686,15 @@
   }
  },
  {
-  "id": 644114,
-  "name": "怒莲之刺",
+  "id": 644113,
+  "name": "驱雷",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。提升100%攻速，受到的全部伤害转移给穿戴银莲庇佑的单位。",
+  "description": "唯一。每2秒召唤2道雷电轰击敌我双方任意2名单位（穿戴者除外）。造成目标30%最大生命值的法术伤害（命中友军不触发吸血）。若命中司空震则改为使其快速攻击4次。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -3521,12 +3707,61 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644114/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644113/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [],
+  "detail": {
+   "atlasSubType": 5,
+   "atlasSubTypeName": "特殊装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 641003,
+  "name": "聚灵法杖",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 5,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一，无法拆卸。法术攻击力+30，普攻附带自身70%法术攻击力。每击败1名英雄，永久获得5点法术攻击力，战斗胜利翻倍（已击败：0)。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641003/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -3551,6 +3786,7 @@
  {
   "id": 643801,
   "name": "噬神之书",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3599,6 +3835,7 @@
  {
   "id": 643701,
   "name": "征服之剑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3645,56 +3882,9 @@
   }
  },
  {
-  "id": 641014,
-  "name": "盛华",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 5,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一，无法拆卸。每次战斗结束后永久增加200点生命值，战斗胜利翻倍。增加生命值超过2000时，额外增加15%生命值上限。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641014/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [],
-  "detail": {
-   "atlasSubType": 5,
-   "atlasSubTypeName": "特殊装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
   "id": 641009,
   "name": "静谧之铃",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3741,8 +3931,58 @@
   }
  },
  {
+  "id": 641007,
+  "name": "热血拳套",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 5,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。攻击速度+30%。攻速上限改为5.0。战斗期间，每获得2点法力值，提升1%攻击速度。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641007/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641007/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641007/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641007/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [],
+  "detail": {
+   "atlasSubType": 5,
+   "atlasSubTypeName": "特殊装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
   "id": 641005,
   "name": "捕能手套",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3791,6 +4031,7 @@
  {
   "id": 641004,
   "name": "分身镜",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3837,14 +4078,15 @@
   }
  },
  {
-  "id": 644113,
-  "name": "驱雷",
+  "id": 641014,
+  "name": "盛华",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一。每2秒召唤2道雷电轰击敌我双方任意2名单位（穿戴者除外）。造成目标30%最大生命值的法术伤害（命中友军不触发吸血）。若命中司空震则改为使其快速攻击4次。",
+  "description": "唯一，无法拆卸。每次战斗结束后永久增加200点生命值，战斗胜利翻倍。增加生命值超过2000时，额外增加15%生命值上限。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -3857,12 +4099,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644113/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641014/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644113/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641014/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -3885,14 +4127,15 @@
   }
  },
  {
-  "id": 641021,
-  "name": "青莲剑谱",
+  "id": 644114,
+  "name": "怒莲之刺",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一，限定近战英雄。暴击率+40%。穿戴者释放的技能替换为青莲剑歌。",
+  "description": "唯一。提升100%攻速，受到的全部伤害转移给穿戴银莲庇佑的单位。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -3905,12 +4148,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641021/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644114/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644114/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -3935,6 +4178,7 @@
  {
   "id": 644115,
   "name": "银莲庇佑",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -3983,6 +4227,7 @@
  {
   "id": 644116,
   "name": "机器头",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -4031,6 +4276,7 @@
  {
   "id": 644117,
   "name": "阿科米亚之子",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -4077,8 +4323,58 @@
   }
  },
  {
+  "id": 644118,
+  "name": "套娃枪",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 5,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一。每次普攻30%概率产生1个无法释放技能的分身，持续2秒。造成50%伤害，承受500%的伤害（分身继承此效果）。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/644118/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/644118/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/644118/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/644118/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [],
+  "detail": {
+   "atlasSubType": 5,
+   "atlasSubTypeName": "特殊装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
   "id": 644119,
   "name": "磐石之心",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -4125,56 +4421,9 @@
   }
  },
  {
-  "id": 641002,
-  "name": "百锻刀",
-  "type": "equipment",
-  "typeName": "装备牌",
-  "quality": 5,
-  "relationId": 307,
-  "relationName": "无阵营",
-  "description": "唯一，无法拆卸。物理攻击力+30。每击败1名英雄，永久获得5点物理攻击力，战斗胜利翻倍（已击败：0）。",
-  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
-  "effectTypeDescription": "",
-  "visibleOnOfficialSite": true,
-  "keywords": [],
-  "labels": [],
-  "talentStageType": 0,
-  "talentStageDescription": "",
-  "shopBuyCost": {
-   "Type": 1,
-   "Count": 1
-  },
-  "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641002/card.png",
-   "imageBg": "",
-   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
-   "skillIcon": "",
-   "awakeningImage": ""
-  },
-  "properties": null,
-  "skill": null,
-  "awakening": null,
-  "group": {
-   "id": 0,
-   "name": "",
-   "description": "",
-   "unlockScore": null
-  },
-  "previewCards": [],
-  "sourceCards": [],
-  "detail": {
-   "atlasSubType": 5,
-   "atlasSubTypeName": "特殊装备",
-   "equipTypeID": 3,
-   "equipTypeName": "通用装备"
-  }
- },
- {
   "id": 641008,
   "name": "小鹿的庇护",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
@@ -4231,14 +4480,15 @@
   }
  },
  {
-  "id": 641003,
-  "name": "聚灵法杖",
+  "id": 641021,
+  "name": "青莲剑谱",
+  "gameType": "wanxiang",
   "type": "equipment",
   "typeName": "装备牌",
   "quality": 5,
   "relationId": 307,
   "relationName": "无阵营",
-  "description": "唯一，无法拆卸。法术攻击力+30，普攻附带自身70%法术攻击力。每击败1名英雄，永久获得5点法术攻击力，战斗胜利翻倍（已击败：0)。",
+  "description": "唯一，限定近战英雄。暴击率+40%。穿戴者释放的技能替换为青莲剑歌。",
   "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
   "effectTypeDescription": "",
   "visibleOnOfficialSite": true,
@@ -4251,12 +4501,12 @@
    "Count": 1
   },
   "assets": {
-   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
-   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
-   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641003/card.png",
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641021/card.png",
    "imageBg": "",
    "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
-   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641003/icon.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641021/icon.png",
    "skillIcon": "",
    "awakeningImage": ""
   },
@@ -4274,6 +4524,104 @@
   "detail": {
    "atlasSubType": 5,
    "atlasSubTypeName": "特殊装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 641002,
+  "name": "百锻刀",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 5,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "唯一，无法拆卸。物理攻击力+30。每击败1名英雄，永久获得5点物理攻击力，战斗胜利翻倍（已击败：0）。",
+  "cardGetDescription": "来源: 该卡通过商店购买、效果锦囊、拍卖等渠道获得。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/641002/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q5-r307-g0.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/641002/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [],
+  "detail": {
+   "atlasSubType": 5,
+   "atlasSubTypeName": "特殊装备",
+   "equipTypeID": 3,
+   "equipTypeName": "通用装备"
+  }
+ },
+ {
+  "id": 42101,
+  "name": "玄微之种",
+  "gameType": "wanxiang",
+  "type": "equipment",
+  "typeName": "装备牌",
+  "quality": 1,
+  "relationId": 307,
+  "relationName": "无阵营",
+  "description": "穿戴者获得牺牲：生命值百分比最低的己方英雄恢复200（+20%最大生命值）点生命值。",
+  "cardGetDescription": "来源：鬼谷子的先知图腾。",
+  "effectTypeDescription": "",
+  "visibleOnOfficialSite": true,
+  "keywords": [],
+  "labels": [],
+  "talentStageType": 0,
+  "talentStageDescription": "",
+  "shopBuyCost": {
+   "Type": 1,
+   "Count": 1
+  },
+  "assets": {
+   "thumbnail": "https://static.datatft.com/wxq/wxq-database/equipments/42101/icon.png",
+   "image": "https://static.datatft.com/wxq/wxq-database/equipments/42101/icon.png",
+   "cardImage": "https://static.datatft.com/wxq/wxq-database/equipments/42101/card.png",
+   "imageBg": "",
+   "levelIcon": "https://static.datatft.com/wxq/wxq-database/shared/levels/heroes/q1-r307-g0.png",
+   "listImage": "https://static.datatft.com/wxq/wxq-database/equipments/42101/icon.png",
+   "skillIcon": "",
+   "awakeningImage": ""
+  },
+  "properties": null,
+  "skill": null,
+  "awakening": null,
+  "group": {
+   "id": 0,
+   "name": "",
+   "description": "",
+   "unlockScore": null
+  },
+  "previewCards": [],
+  "sourceCards": [],
+  "detail": {
+   "atlasSubType": 4,
+   "atlasSubTypeName": "普通装备",
    "equipTypeID": 3,
    "equipTypeName": "通用装备"
   }
