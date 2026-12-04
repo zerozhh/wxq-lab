@@ -1,0 +1,2839 @@
+{
+ "queriedAt": "2026-12-04T01:36:47.647Z",
+ "global": {
+  "base": {
+   "count": 360334,
+   "avgPlacement": 3.5,
+   "firstRate": 0.1667,
+   "top3Rate": 0.5
+  },
+  "total": 60056
+ },
+ "comps": {
+  "花木兰女武神": {
+   "heroes": [
+    "花木兰",
+    "程咬金",
+    "李白",
+    "上官婉儿",
+    "武则天"
+   ],
+   "base": {
+    "count": 28314,
+    "avgPlacement": 3.2192,
+    "firstRate": 0.2224,
+    "top3Rate": 0.5701
+   },
+   "total": 6296,
+   "topHeroes": [
+    {
+     "id": "1311",
+     "first": 0.2224,
+     "top3": 0.5701,
+     "count": 28314,
+     "avgLevel": 137.7307
+    },
+    {
+     "id": "1361",
+     "first": 0.2224,
+     "top3": 0.5701,
+     "count": 28314,
+     "avgLevel": 114.8156
+    },
+    {
+     "id": "1441",
+     "first": 0.2224,
+     "top3": 0.5701,
+     "count": 28314,
+     "avgLevel": 220.705
+    },
+    {
+     "id": "1541",
+     "first": 0.2224,
+     "top3": 0.5701,
+     "count": 28314,
+     "avgLevel": 393.3432
+    },
+    {
+     "id": "5131",
+     "first": 0.2224,
+     "top3": 0.5701,
+     "count": 28314,
+     "avgLevel": 115.6841
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1541",
+     "itemId": "643103",
+     "first": 0.2349,
+     "count": 16532
+    },
+    {
+     "heroId": "1541",
+     "itemId": "641010",
+     "first": 0.2399,
+     "count": 15462
+    },
+    {
+     "heroId": "1541",
+     "itemId": "643604",
+     "first": 0.2589,
+     "count": 13751
+    },
+    {
+     "heroId": "1541",
+     "itemId": "643704",
+     "first": 0.2143,
+     "count": 4778
+    },
+    {
+     "heroId": "1541",
+     "itemId": "643803",
+     "first": 0.1552,
+     "count": 4543
+    },
+    {
+     "heroId": "1541",
+     "itemId": "644116",
+     "first": 0.3687,
+     "count": 4462
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643604"
+     ],
+     "first": 0.2978,
+     "count": 3069
+    },
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643803"
+     ],
+     "first": 0.2073,
+     "count": 1013
+    },
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "641010",
+      "643103",
+      "644116"
+     ],
+     "first": 0.4072,
+     "count": 835
+    },
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "643103",
+      "643604",
+      "643704"
+     ],
+     "first": 0.2488,
+     "count": 631
+    },
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "641010",
+      "643604",
+      "643704"
+     ],
+     "first": 0.2788,
+     "count": 624
+    },
+    {
+     "heroId": "1541",
+     "itemIds": [
+      "643103",
+      "643604",
+      "644116"
+     ],
+     "first": 0.4177,
+     "count": 620
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 1446,
+     "avgPlacement1": 2.7676,
+     "count2": 6009,
+     "avgPlacement2": 3.0165,
+     "count3": 20719,
+     "avgPlacement3": 3.3149,
+     "count": 28174
+    },
+    {
+     "heroId": "1751",
+     "count1": 5283,
+     "avgPlacement1": 2.6678,
+     "count2": 9710,
+     "avgPlacement2": 3.0563,
+     "count3": 12204,
+     "avgPlacement3": 3.6625,
+     "count": 27197
+    },
+    {
+     "heroId": "1441",
+     "count1": 13273,
+     "avgPlacement1": 3.285,
+     "count2": 5544,
+     "avgPlacement2": 3.5179,
+     "count3": 874,
+     "avgPlacement3": 3.4989,
+     "count": 19691
+    },
+    {
+     "heroId": "1481",
+     "count1": 12759,
+     "avgPlacement1": 3.2416,
+     "count2": 4954,
+     "avgPlacement2": 3.1163,
+     "count3": 664,
+     "avgPlacement3": 2.9443,
+     "count": 18377
+    },
+    {
+     "heroId": "1541",
+     "count1": 13223,
+     "avgPlacement1": 3.3433,
+     "count2": 4103,
+     "avgPlacement2": 3.7005,
+     "count3": 465,
+     "avgPlacement3": 3.8581,
+     "count": 17791
+    },
+    {
+     "heroId": "5051",
+     "count1": 8407,
+     "avgPlacement1": 3.2346,
+     "count2": 6171,
+     "avgPlacement2": 3.2541,
+     "count3": 1905,
+     "avgPlacement3": 3.2262,
+     "count": 16483
+    },
+    {
+     "heroId": "1461",
+     "count1": 11801,
+     "avgPlacement1": 3.2765,
+     "count2": 3978,
+     "avgPlacement2": 3.3643,
+     "count3": 664,
+     "avgPlacement3": 3.4413,
+     "count": 16443
+    },
+    {
+     "heroId": "5371",
+     "count1": 12124,
+     "avgPlacement1": 3.2369,
+     "count2": 3513,
+     "avgPlacement2": 3.1403,
+     "count3": 299,
+     "avgPlacement3": 3.0301,
+     "count": 15936
+    }
+   ]
+  },
+  "公孙离融合": {
+   "heroes": [
+    "公孙离",
+    "猪八戒",
+    "张良",
+    "鬼谷子",
+    "云中君"
+   ],
+   "base": {
+    "count": 5604,
+    "avgPlacement": 3.1085,
+    "firstRate": 0.1115,
+    "top3Rate": 0.629
+   },
+   "total": 625,
+   "topHeroes": [
+    {
+     "id": "1561",
+     "first": 0.1115,
+     "top3": 0.629,
+     "count": 5604,
+     "avgLevel": 128.1395
+    },
+    {
+     "id": "1891",
+     "first": 0.1115,
+     "top3": 0.629,
+     "count": 5604,
+     "avgLevel": 96.6602
+    },
+    {
+     "id": "1991",
+     "first": 0.1115,
+     "top3": 0.629,
+     "count": 5604,
+     "avgLevel": 232.0325
+    },
+    {
+     "id": "5061",
+     "first": 0.1115,
+     "top3": 0.629,
+     "count": 5604,
+     "avgLevel": 83.487
+    },
+    {
+     "id": "5111",
+     "first": 0.1115,
+     "top3": 0.629,
+     "count": 5604,
+     "avgLevel": 201.3055
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1991",
+     "itemId": "641015",
+     "first": 0.1187,
+     "count": 3311
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643205",
+     "first": 0.1071,
+     "count": 2567
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643803",
+     "first": 0.1263,
+     "count": 1924
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643703",
+     "first": 0.1045,
+     "count": 1483
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643302",
+     "first": 0.1165,
+     "count": 1390
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643303",
+     "first": 0.1116,
+     "count": 699
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643803"
+     ],
+     "first": 0.1303,
+     "count": 284
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643302"
+     ],
+     "first": 0.1048,
+     "count": 229
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643703"
+     ],
+     "first": 0.1173,
+     "count": 196
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643302",
+      "643803"
+     ],
+     "first": 0.1688,
+     "count": 154
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643302",
+      "643703"
+     ],
+     "first": 0.0986,
+     "count": 142
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643703",
+      "643803"
+     ],
+     "first": 0.1327,
+     "count": 98
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 399,
+     "avgPlacement1": 2.5865,
+     "count2": 1467,
+     "avgPlacement2": 2.9032,
+     "count3": 3689,
+     "avgPlacement3": 3.2581,
+     "count": 5555
+    },
+    {
+     "heroId": "5051",
+     "count1": 2404,
+     "avgPlacement1": 3.074,
+     "count2": 1442,
+     "avgPlacement2": 3.3211,
+     "count3": 407,
+     "avgPlacement3": 3.5725,
+     "count": 4253
+    },
+    {
+     "heroId": "1751",
+     "count1": 655,
+     "avgPlacement1": 2.6504,
+     "count2": 1353,
+     "avgPlacement2": 3.0458,
+     "count3": 1767,
+     "avgPlacement3": 3.4522,
+     "count": 3775
+    },
+    {
+     "heroId": "1231",
+     "count1": 2173,
+     "avgPlacement1": 3.0888,
+     "count2": 1185,
+     "avgPlacement2": 3.2262,
+     "count3": 224,
+     "avgPlacement3": 3.0625,
+     "count": 3582
+    },
+    {
+     "heroId": "1411",
+     "count1": 2343,
+     "avgPlacement1": 3.1566,
+     "count2": 1112,
+     "avgPlacement2": 2.9568,
+     "count3": 91,
+     "avgPlacement3": 2.5934,
+     "count": 3546
+    },
+    {
+     "heroId": "1891",
+     "count1": 2451,
+     "avgPlacement1": 3.2109,
+     "count2": 737,
+     "avgPlacement2": 3.3406,
+     "count3": 67,
+     "avgPlacement3": 3.4627,
+     "count": 3255
+    },
+    {
+     "heroId": "1211",
+     "count1": 2073,
+     "avgPlacement1": 3.1486,
+     "count2": 821,
+     "avgPlacement2": 3.0122,
+     "count3": 115,
+     "avgPlacement3": 2.6087,
+     "count": 3009
+    },
+    {
+     "heroId": "1281",
+     "count1": 2026,
+     "avgPlacement1": 3.0755,
+     "count2": 850,
+     "avgPlacement2": 2.7435,
+     "count3": 86,
+     "avgPlacement3": 2.2558,
+     "count": 2962
+    }
+   ]
+  },
+  "公孙离标准": {
+   "heroes": [
+    "公孙离",
+    "虞姬",
+    "鬼谷子",
+    "少司缘",
+    "张良"
+   ],
+   "base": {
+    "count": 14123,
+    "avgPlacement": 3.2478,
+    "firstRate": 0.1042,
+    "top3Rate": 0.5776
+   },
+   "total": 1471,
+   "topHeroes": [
+    {
+     "id": "1561",
+     "first": 0.1042,
+     "top3": 0.5776,
+     "count": 14123,
+     "avgLevel": 99.9281
+    },
+    {
+     "id": "1741",
+     "first": 0.1042,
+     "top3": 0.5776,
+     "count": 14123,
+     "avgLevel": 101.7701
+    },
+    {
+     "id": "1891",
+     "first": 0.1042,
+     "top3": 0.5776,
+     "count": 14123,
+     "avgLevel": 96.6311
+    },
+    {
+     "id": "1991",
+     "first": 0.1042,
+     "top3": 0.5776,
+     "count": 14123,
+     "avgLevel": 176.8379
+    },
+    {
+     "id": "5771",
+     "first": 0.1042,
+     "top3": 0.5776,
+     "count": 14123,
+     "avgLevel": 92.017
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1991",
+     "itemId": "643205",
+     "first": 0.1077,
+     "count": 7333
+    },
+    {
+     "heroId": "1991",
+     "itemId": "641015",
+     "first": 0.1073,
+     "count": 7232
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643703",
+     "first": 0.1288,
+     "count": 6016
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643302",
+     "first": 0.1327,
+     "count": 4649
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643803",
+     "first": 0.1055,
+     "count": 3289
+    },
+    {
+     "heroId": "1991",
+     "itemId": "643303",
+     "first": 0.1048,
+     "count": 1594
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643703"
+     ],
+     "first": 0.134,
+     "count": 791
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643302",
+      "643703"
+     ],
+     "first": 0.1518,
+     "count": 738
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643302"
+     ],
+     "first": 0.1234,
+     "count": 697
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "643205",
+      "643302",
+      "643703"
+     ],
+     "first": 0.2033,
+     "count": 605
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "641015",
+      "643205",
+      "643803"
+     ],
+     "first": 0.0911,
+     "count": 450
+    },
+    {
+     "heroId": "1991",
+     "itemIds": [
+      "643205",
+      "643703",
+      "643803"
+     ],
+     "first": 0.1388,
+     "count": 281
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 823,
+     "avgPlacement1": 2.7072,
+     "count2": 3262,
+     "avgPlacement2": 3.0095,
+     "count3": 9943,
+     "avgPlacement3": 3.3824,
+     "count": 14028
+    },
+    {
+     "heroId": "5051",
+     "count1": 6062,
+     "avgPlacement1": 3.2206,
+     "count2": 3487,
+     "avgPlacement2": 3.4107,
+     "count3": 1100,
+     "avgPlacement3": 3.7555,
+     "count": 10649
+    },
+    {
+     "heroId": "1751",
+     "count1": 1809,
+     "avgPlacement1": 2.7772,
+     "count2": 3376,
+     "avgPlacement2": 3.1443,
+     "count3": 4747,
+     "avgPlacement3": 3.5762,
+     "count": 9932
+    },
+    {
+     "heroId": "1231",
+     "count1": 5424,
+     "avgPlacement1": 3.2754,
+     "count2": 2770,
+     "avgPlacement2": 3.3798,
+     "count3": 491,
+     "avgPlacement3": 3.3381,
+     "count": 8685
+    },
+    {
+     "heroId": "1411",
+     "count1": 5734,
+     "avgPlacement1": 3.2836,
+     "count2": 2542,
+     "avgPlacement2": 3.1625,
+     "count3": 235,
+     "avgPlacement3": 2.7021,
+     "count": 8511
+    },
+    {
+     "heroId": "1891",
+     "count1": 5971,
+     "avgPlacement1": 3.3417,
+     "count2": 1749,
+     "avgPlacement2": 3.4471,
+     "count3": 189,
+     "avgPlacement3": 3.4815,
+     "count": 7909
+    },
+    {
+     "heroId": "1441",
+     "count1": 4452,
+     "avgPlacement1": 3.2691,
+     "count2": 2593,
+     "avgPlacement2": 3.2495,
+     "count3": 648,
+     "avgPlacement3": 3.1235,
+     "count": 7693
+    },
+    {
+     "heroId": "1211",
+     "count1": 4997,
+     "avgPlacement1": 3.3304,
+     "count2": 2227,
+     "avgPlacement2": 3.1123,
+     "count3": 384,
+     "avgPlacement3": 2.9505,
+     "count": 7608
+    }
+   ]
+  },
+  "猪八戒保送": {
+   "heroes": [
+    "猪八戒",
+    "明世隐",
+    "瑶",
+    "姬小满",
+    "刘禅",
+    "太乙真人"
+   ],
+   "base": {
+    "count": 4825,
+    "avgPlacement": 2.9175,
+    "firstRate": 0.2846,
+    "top3Rate": 0.628
+   },
+   "total": 1373,
+   "topHeroes": [
+    {
+     "id": "1141",
+     "first": 0.2846,
+     "top3": 0.628,
+     "count": 4825,
+     "avgLevel": 109.1863
+    },
+    {
+     "id": "1861",
+     "first": 0.2846,
+     "top3": 0.628,
+     "count": 4825,
+     "avgLevel": 32.9967
+    },
+    {
+     "id": "5011",
+     "first": 0.2846,
+     "top3": 0.628,
+     "count": 4825,
+     "avgLevel": 174.1053
+    },
+    {
+     "id": "5051",
+     "first": 0.2846,
+     "top3": 0.628,
+     "count": 4825,
+     "avgLevel": 156.1229
+    },
+    {
+     "id": "5111",
+     "first": 0.2846,
+     "top3": 0.628,
+     "count": 4825,
+     "avgLevel": 496.3782
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "5111",
+     "itemId": "643604",
+     "first": 0.3181,
+     "count": 3480
+    },
+    {
+     "heroId": "5111",
+     "itemId": "643804",
+     "first": 0.2635,
+     "count": 2630
+    },
+    {
+     "heroId": "5111",
+     "itemId": "643504",
+     "first": 0.3038,
+     "count": 1850
+    },
+    {
+     "heroId": "5111",
+     "itemId": "643502",
+     "first": 0.2506,
+     "count": 1349
+    },
+    {
+     "heroId": "5111",
+     "itemId": "643105",
+     "first": 0.2324,
+     "count": 641
+    },
+    {
+     "heroId": "5111",
+     "itemId": "644116",
+     "first": 0.49,
+     "count": 598
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643504",
+      "643604",
+      "643804"
+     ],
+     "first": 0.3547,
+     "count": 516
+    },
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643502",
+      "643604",
+      "643804"
+     ],
+     "first": 0.2413,
+     "count": 373
+    },
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643604",
+      "643804",
+      "644116"
+     ],
+     "first": 0.5473,
+     "count": 148
+    },
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643105",
+      "643604",
+      "643804"
+     ],
+     "first": 0.2422,
+     "count": 128
+    },
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643502",
+      "643504",
+      "643604"
+     ],
+     "first": 0.2677,
+     "count": 127
+    },
+    {
+     "heroId": "5111",
+     "itemIds": [
+      "643504",
+      "643604",
+      "644116"
+     ],
+     "first": 0.5745,
+     "count": 94
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 499,
+     "avgPlacement1": 2.2545,
+     "count2": 1438,
+     "avgPlacement2": 2.6871,
+     "count3": 2826,
+     "avgPlacement3": 3.1709,
+     "count": 4763
+    },
+    {
+     "heroId": "5051",
+     "count1": 2145,
+     "avgPlacement1": 2.8429,
+     "count2": 1369,
+     "avgPlacement2": 2.9774,
+     "count3": 353,
+     "avgPlacement3": 3.2776,
+     "count": 3867
+    },
+    {
+     "heroId": "1231",
+     "count1": 2342,
+     "avgPlacement1": 2.9599,
+     "count2": 1244,
+     "avgPlacement2": 3.1302,
+     "count3": 190,
+     "avgPlacement3": 3.5368,
+     "count": 3776
+    },
+    {
+     "heroId": "1411",
+     "count1": 2479,
+     "avgPlacement1": 2.9806,
+     "count2": 1134,
+     "avgPlacement2": 3.0406,
+     "count3": 96,
+     "avgPlacement3": 3.2396,
+     "count": 3709
+    },
+    {
+     "heroId": "1281",
+     "count1": 2278,
+     "avgPlacement1": 2.9421,
+     "count2": 1002,
+     "avgPlacement2": 2.7435,
+     "count3": 102,
+     "avgPlacement3": 2.7451,
+     "count": 3382
+    },
+    {
+     "heroId": "1891",
+     "count1": 2200,
+     "avgPlacement1": 2.9382,
+     "count2": 945,
+     "avgPlacement2": 2.7926,
+     "count3": 178,
+     "avgPlacement3": 2.6404,
+     "count": 3323
+    },
+    {
+     "heroId": "1271",
+     "count1": 2266,
+     "avgPlacement1": 2.9444,
+     "count2": 866,
+     "avgPlacement2": 2.7737,
+     "count3": 65,
+     "avgPlacement3": 2.8154,
+     "count": 3197
+    },
+    {
+     "heroId": "1461",
+     "count1": 2049,
+     "avgPlacement1": 2.9712,
+     "count2": 905,
+     "avgPlacement2": 2.9425,
+     "count3": 189,
+     "avgPlacement3": 2.9683,
+     "count": 3143
+    }
+   ]
+  },
+  "孙悟空完全体": {
+   "heroes": [
+    "孙悟空",
+    "阿轲",
+    "露娜",
+    "周瑜"
+   ],
+   "base": {
+    "count": 2270,
+    "avgPlacement": 4.3079,
+    "firstRate": 0.1511,
+    "top3Rate": 0.289
+   },
+   "total": 343,
+   "topHeroes": [
+    {
+     "id": "1161",
+     "first": 0.1511,
+     "top3": 0.289,
+     "count": 2270,
+     "avgLevel": 282.8546
+    },
+    {
+     "id": "1241",
+     "first": 0.1511,
+     "top3": 0.289,
+     "count": 2270,
+     "avgLevel": 189.293
+    },
+    {
+     "id": "1461",
+     "first": 0.1511,
+     "top3": 0.289,
+     "count": 2270,
+     "avgLevel": 212.3119
+    },
+    {
+     "id": "1671",
+     "first": 0.1511,
+     "top3": 0.289,
+     "count": 2270,
+     "avgLevel": 307.737
+    },
+    {
+     "id": "1281",
+     "first": 0.1275,
+     "top3": 0.2462,
+     "count": 2063,
+     "avgLevel": 172.1188
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1671",
+     "itemId": "643103",
+     "first": 0.2043,
+     "count": 930
+    },
+    {
+     "heroId": "1671",
+     "itemId": "641010",
+     "first": 0.1749,
+     "count": 732
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643703",
+     "first": 0.1847,
+     "count": 563
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643803",
+     "first": 0.2386,
+     "count": 549
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643404",
+     "first": 0.1818,
+     "count": 539
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643304",
+     "first": 0.1812,
+     "count": 436
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "643103",
+      "643404",
+      "643803"
+     ],
+     "first": 0.3548,
+     "count": 62
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643803"
+     ],
+     "first": 0.2549,
+     "count": 51
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643404"
+     ],
+     "first": 0.2708,
+     "count": 48
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643703"
+     ],
+     "first": 0.2979,
+     "count": 47
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643304"
+     ],
+     "first": 0.1707,
+     "count": 41
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "643103",
+      "643703",
+      "643803"
+     ],
+     "first": 0.2927,
+     "count": 41
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 164,
+     "avgPlacement1": 3.5061,
+     "count2": 539,
+     "avgPlacement2": 4.0965,
+     "count3": 1545,
+     "avgPlacement3": 4.4893,
+     "count": 2248
+    },
+    {
+     "heroId": "1231",
+     "count1": 1100,
+     "avgPlacement1": 4.4145,
+     "count2": 403,
+     "avgPlacement2": 4.7792,
+     "count3": 56,
+     "avgPlacement3": 4.875,
+     "count": 1559
+    },
+    {
+     "heroId": "5051",
+     "count1": 600,
+     "avgPlacement1": 4.1783,
+     "count2": 528,
+     "avgPlacement2": 4.4337,
+     "count3": 248,
+     "avgPlacement3": 4.6895,
+     "count": 1376
+    },
+    {
+     "heroId": "1751",
+     "count1": 255,
+     "avgPlacement1": 3.5412,
+     "count2": 440,
+     "avgPlacement2": 4.2659,
+     "count3": 628,
+     "avgPlacement3": 4.758,
+     "count": 1323
+    },
+    {
+     "heroId": "1461",
+     "count1": 921,
+     "avgPlacement1": 4.4734,
+     "count2": 300,
+     "avgPlacement2": 4.6567,
+     "count3": 50,
+     "avgPlacement3": 4.8,
+     "count": 1271
+    },
+    {
+     "heroId": "5011",
+     "count1": 981,
+     "avgPlacement1": 4.3578,
+     "count2": 246,
+     "avgPlacement2": 4.2236,
+     "count3": 28,
+     "avgPlacement3": 4.3214,
+     "count": 1255
+    },
+    {
+     "heroId": "1481",
+     "count1": 917,
+     "avgPlacement1": 4.3272,
+     "count2": 272,
+     "avgPlacement2": 4.2022,
+     "count3": 41,
+     "avgPlacement3": 4.1463,
+     "count": 1230
+    },
+    {
+     "heroId": "1411",
+     "count1": 1044,
+     "avgPlacement1": 4.5134,
+     "count2": 179,
+     "avgPlacement2": 4.5363,
+     "count3": 4,
+     "avgPlacement3": 3.5,
+     "count": 1227
+    }
+   ]
+  },
+  "李信运营": {
+   "heroes": [
+    "李信",
+    "铠",
+    "钟馗",
+    "太乙真人",
+    "明世隐"
+   ],
+   "base": {
+    "count": 10782,
+    "avgPlacement": 3.2857,
+    "firstRate": 0.1581,
+    "top3Rate": 0.5538
+   },
+   "total": 1705,
+   "topHeroes": [
+    {
+     "id": "1751",
+     "first": 0.1581,
+     "top3": 0.5538,
+     "count": 10782,
+     "avgLevel": 27.7162
+    },
+    {
+     "id": "1861",
+     "first": 0.1581,
+     "top3": 0.5538,
+     "count": 10782,
+     "avgLevel": 16.911
+    },
+    {
+     "id": "1931",
+     "first": 0.1581,
+     "top3": 0.5538,
+     "count": 10782,
+     "avgLevel": 39.1119
+    },
+    {
+     "id": "5011",
+     "first": 0.1581,
+     "top3": 0.5538,
+     "count": 10782,
+     "avgLevel": 24.5548
+    },
+    {
+     "id": "5071",
+     "first": 0.1581,
+     "top3": 0.5538,
+     "count": 10782,
+     "avgLevel": 327.5964
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "5071",
+     "itemId": "641010",
+     "first": 0.1749,
+     "count": 5168
+    },
+    {
+     "heroId": "5071",
+     "itemId": "643103",
+     "first": 0.1743,
+     "count": 5036
+    },
+    {
+     "heroId": "5071",
+     "itemId": "643704",
+     "first": 0.1988,
+     "count": 3139
+    },
+    {
+     "heroId": "5071",
+     "itemId": "643208",
+     "first": 0.138,
+     "count": 3050
+    },
+    {
+     "heroId": "5071",
+     "itemId": "643803",
+     "first": 0.1084,
+     "count": 1735
+    },
+    {
+     "heroId": "5071",
+     "itemId": "643604",
+     "first": 0.197,
+     "count": 1523
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643704"
+     ],
+     "first": 0.2763,
+     "count": 427
+    },
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643208"
+     ],
+     "first": 0.1936,
+     "count": 346
+    },
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643803"
+     ],
+     "first": 0.1213,
+     "count": 239
+    },
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "641010",
+      "643208",
+      "643704"
+     ],
+     "first": 0.1879,
+     "count": 149
+    },
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "643103",
+      "643208",
+      "643704"
+     ],
+     "first": 0.1507,
+     "count": 146
+    },
+    {
+     "heroId": "5071",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643604"
+     ],
+     "first": 0.2734,
+     "count": 128
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 855,
+     "avgPlacement1": 2.7298,
+     "count2": 2899,
+     "avgPlacement2": 3.0479,
+     "count3": 6939,
+     "avgPlacement3": 3.4649,
+     "count": 10693
+    },
+    {
+     "heroId": "1751",
+     "count1": 2153,
+     "avgPlacement1": 2.8569,
+     "count2": 3825,
+     "avgPlacement2": 3.2039,
+     "count3": 4303,
+     "avgPlacement3": 3.65,
+     "count": 10281
+    },
+    {
+     "heroId": "1441",
+     "count1": 4680,
+     "avgPlacement1": 3.3229,
+     "count2": 2592,
+     "avgPlacement2": 3.4163,
+     "count3": 468,
+     "avgPlacement3": 3.2479,
+     "count": 7740
+    },
+    {
+     "heroId": "1541",
+     "count1": 4672,
+     "avgPlacement1": 3.3339,
+     "count2": 2127,
+     "avgPlacement2": 3.4913,
+     "count3": 296,
+     "avgPlacement3": 3.2736,
+     "count": 7095
+    },
+    {
+     "heroId": "5051",
+     "count1": 3669,
+     "avgPlacement1": 3.2453,
+     "count2": 2447,
+     "avgPlacement2": 3.3118,
+     "count3": 756,
+     "avgPlacement3": 3.4061,
+     "count": 6872
+    },
+    {
+     "heroId": "1361",
+     "count1": 4706,
+     "avgPlacement1": 3.3572,
+     "count2": 1798,
+     "avgPlacement2": 3.3899,
+     "count3": 171,
+     "avgPlacement3": 3.0877,
+     "count": 6675
+    },
+    {
+     "heroId": "1231",
+     "count1": 4198,
+     "avgPlacement1": 3.3364,
+     "count2": 1997,
+     "avgPlacement2": 3.4096,
+     "count3": 302,
+     "avgPlacement3": 3.2417,
+     "count": 6497
+    },
+    {
+     "heroId": "5131",
+     "count1": 4581,
+     "avgPlacement1": 3.3648,
+     "count2": 1567,
+     "avgPlacement2": 3.3376,
+     "count3": 133,
+     "avgPlacement3": 2.9023,
+     "count": 6281
+    }
+   ]
+  },
+  "嬴政法师": {
+   "heroes": [
+    "嬴政",
+    "庄周",
+    "蒙犽",
+    "芈月",
+    "白起"
+   ],
+   "base": {
+    "count": 5614,
+    "avgPlacement": 4.2216,
+    "firstRate": 0.0689,
+    "top3Rate": 0.3151
+   },
+   "total": 387,
+   "topHeroes": [
+    {
+     "id": "1101",
+     "first": 0.0689,
+     "top3": 0.3151,
+     "count": 5614,
+     "avgLevel": 244.3427
+    },
+    {
+     "id": "1131",
+     "first": 0.0689,
+     "top3": 0.3151,
+     "count": 5614,
+     "avgLevel": 57.9827
+    },
+    {
+     "id": "1201",
+     "first": 0.0689,
+     "top3": 0.3151,
+     "count": 5614,
+     "avgLevel": 31.7284
+    },
+    {
+     "id": "1211",
+     "first": 0.0689,
+     "top3": 0.3151,
+     "count": 5614,
+     "avgLevel": 33.0656
+    },
+    {
+     "id": "5241",
+     "first": 0.0689,
+     "top3": 0.3151,
+     "count": 5614,
+     "avgLevel": 27.2478
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1101",
+     "itemId": "643803",
+     "first": 0.0533,
+     "count": 3300
+    },
+    {
+     "heroId": "1101",
+     "itemId": "643703",
+     "first": 0.0546,
+     "count": 2068
+    },
+    {
+     "heroId": "1101",
+     "itemId": "643402",
+     "first": 0.0421,
+     "count": 1878
+    },
+    {
+     "heroId": "1101",
+     "itemId": "643202",
+     "first": 0.065,
+     "count": 1585
+    },
+    {
+     "heroId": "1101",
+     "itemId": "643403",
+     "first": 0.0914,
+     "count": 1542
+    },
+    {
+     "heroId": "1101",
+     "itemId": "644116",
+     "first": 0.2157,
+     "count": 890
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643402",
+      "643703",
+      "643803"
+     ],
+     "first": 0.033,
+     "count": 273
+    },
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643403",
+      "643703",
+      "643803"
+     ],
+     "first": 0.0279,
+     "count": 251
+    },
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643202",
+      "643402",
+      "643803"
+     ],
+     "first": 0.045,
+     "count": 200
+    },
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643202",
+      "643703",
+      "643803"
+     ],
+     "first": 0.0599,
+     "count": 167
+    },
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643202",
+      "643403",
+      "643803"
+     ],
+     "first": 0.0696,
+     "count": 158
+    },
+    {
+     "heroId": "1101",
+     "itemIds": [
+      "643403",
+      "643801",
+      "643803"
+     ],
+     "first": 0.0963,
+     "count": 135
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 314,
+     "avgPlacement1": 3.5669,
+     "count2": 1306,
+     "avgPlacement2": 3.9257,
+     "count3": 3965,
+     "avgPlacement3": 4.3773,
+     "count": 5585
+    },
+    {
+     "heroId": "1751",
+     "count1": 686,
+     "avgPlacement1": 3.8921,
+     "count2": 1253,
+     "avgPlacement2": 4.0838,
+     "count3": 1883,
+     "avgPlacement3": 4.4657,
+     "count": 3822
+    },
+    {
+     "heroId": "5051",
+     "count1": 1758,
+     "avgPlacement1": 4.2366,
+     "count2": 1469,
+     "avgPlacement2": 4.3084,
+     "count3": 567,
+     "avgPlacement3": 4.2998,
+     "count": 3794
+    },
+    {
+     "heroId": "1231",
+     "count1": 2072,
+     "avgPlacement1": 4.2061,
+     "count2": 1215,
+     "avgPlacement2": 4.3992,
+     "count3": 266,
+     "avgPlacement3": 4.5113,
+     "count": 3553
+    },
+    {
+     "heroId": "1891",
+     "count1": 2101,
+     "avgPlacement1": 4.2956,
+     "count2": 899,
+     "avgPlacement2": 4.1646,
+     "count3": 166,
+     "avgPlacement3": 3.9819,
+     "count": 3166
+    },
+    {
+     "heroId": "1411",
+     "count1": 2234,
+     "avgPlacement1": 4.2529,
+     "count2": 869,
+     "avgPlacement2": 4.1473,
+     "count3": 54,
+     "avgPlacement3": 3.7963,
+     "count": 3157
+    },
+    {
+     "heroId": "1481",
+     "count1": 2359,
+     "avgPlacement1": 4.2768,
+     "count2": 687,
+     "avgPlacement2": 4.2023,
+     "count3": 82,
+     "avgPlacement3": 4.3171,
+     "count": 3128
+    },
+    {
+     "heroId": "1211",
+     "count1": 2394,
+     "avgPlacement1": 4.3104,
+     "count2": 655,
+     "avgPlacement2": 4.4031,
+     "count3": 46,
+     "avgPlacement3": 4.3261,
+     "count": 3095
+    }
+   ]
+  },
+  "海月伏击": {
+   "heroes": [
+    "苏烈",
+    "司空震",
+    "裴擒虎",
+    "海月"
+   ],
+   "base": {
+    "count": 1126,
+    "avgPlacement": 3.881,
+    "firstRate": 0.135,
+    "top3Rate": 0.3872
+   },
+   "total": 152,
+   "topHeroes": [
+    {
+     "id": "1941",
+     "first": 0.135,
+     "top3": 0.3872,
+     "count": 1126,
+     "avgLevel": 245.0728
+    },
+    {
+     "id": "5021",
+     "first": 0.135,
+     "top3": 0.3872,
+     "count": 1126,
+     "avgLevel": 219.6252
+    },
+    {
+     "id": "5211",
+     "first": 0.135,
+     "top3": 0.3872,
+     "count": 1126,
+     "avgLevel": 132.4165
+    },
+    {
+     "id": "5371",
+     "first": 0.135,
+     "top3": 0.3872,
+     "count": 1126,
+     "avgLevel": 248.135
+    },
+    {
+     "id": "1861",
+     "first": 0.1914,
+     "top3": 0.5081,
+     "count": 559,
+     "avgLevel": 25.5671
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1941",
+     "itemId": "643604",
+     "first": 0.1642,
+     "count": 597
+    },
+    {
+     "heroId": "1941",
+     "itemId": "643504",
+     "first": 0.1286,
+     "count": 311
+    },
+    {
+     "heroId": "1941",
+     "itemId": "643804",
+     "first": 0.1307,
+     "count": 199
+    },
+    {
+     "heroId": "1941",
+     "itemId": "643404",
+     "first": 0.1049,
+     "count": 162
+    },
+    {
+     "heroId": "1941",
+     "itemId": "643704",
+     "first": 0.0965,
+     "count": 114
+    },
+    {
+     "heroId": "1941",
+     "itemId": "644113",
+     "first": 0.1474,
+     "count": 95
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "643504",
+      "643604",
+      "643804"
+     ],
+     "first": 0.2308,
+     "count": 26
+    },
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "643504",
+      "643604",
+      "643704"
+     ],
+     "first": 0.1538,
+     "count": 13
+    },
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "643404",
+      "643504",
+      "643604"
+     ],
+     "first": 0.3,
+     "count": 10
+    },
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "643404",
+      "643604",
+      "643804"
+     ],
+     "first": 0.1,
+     "count": 10
+    },
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "643404",
+      "643502",
+      "643604"
+     ],
+     "first": 0.1111,
+     "count": 9
+    },
+    {
+     "heroId": "1941",
+     "itemIds": [
+      "641016",
+      "643504",
+      "643604"
+     ],
+     "first": 0.25,
+     "count": 8
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 80,
+     "avgPlacement1": 3.375,
+     "count2": 265,
+     "avgPlacement2": 3.6226,
+     "count3": 771,
+     "avgPlacement3": 4.0285,
+     "count": 1116
+    },
+    {
+     "heroId": "1751",
+     "count1": 240,
+     "avgPlacement1": 3.5917,
+     "count2": 402,
+     "avgPlacement2": 3.8781,
+     "count3": 431,
+     "avgPlacement3": 4.1485,
+     "count": 1073
+    },
+    {
+     "heroId": "1441",
+     "count1": 456,
+     "avgPlacement1": 4.0154,
+     "count2": 308,
+     "avgPlacement2": 3.6981,
+     "count3": 88,
+     "avgPlacement3": 3.5909,
+     "count": 852
+    },
+    {
+     "heroId": "1541",
+     "count1": 466,
+     "avgPlacement1": 3.8798,
+     "count2": 213,
+     "avgPlacement2": 3.9343,
+     "count3": 38,
+     "avgPlacement3": 3.9474,
+     "count": 717
+    },
+    {
+     "heroId": "5051",
+     "count1": 385,
+     "avgPlacement1": 3.8182,
+     "count2": 193,
+     "avgPlacement2": 3.9482,
+     "count3": 57,
+     "avgPlacement3": 3.8421,
+     "count": 635
+    },
+    {
+     "heroId": "1481",
+     "count1": 469,
+     "avgPlacement1": 3.9467,
+     "count2": 147,
+     "avgPlacement2": 3.9728,
+     "count3": 18,
+     "avgPlacement3": 4.2778,
+     "count": 634
+    },
+    {
+     "heroId": "1231",
+     "count1": 422,
+     "avgPlacement1": 3.936,
+     "count2": 176,
+     "avgPlacement2": 4.3352,
+     "count3": 33,
+     "avgPlacement3": 4.1515,
+     "count": 631
+    },
+    {
+     "heroId": "1361",
+     "count1": 456,
+     "avgPlacement1": 3.9649,
+     "count2": 155,
+     "avgPlacement2": 3.5484,
+     "count3": 18,
+     "avgPlacement3": 4.1111,
+     "count": 629
+    }
+   ]
+  },
+  "孙小宾绝活": {
+   "heroes": [
+    "杨玉环",
+    "吕布",
+    "露娜",
+    "孙悟空",
+    "太乙真人"
+   ],
+   "base": {
+    "count": 25,
+    "avgPlacement": 2.16,
+    "firstRate": 0.48,
+    "top3Rate": 0.8
+   },
+   "total": 12,
+   "topHeroes": [
+    {
+     "id": "1231",
+     "first": 0.48,
+     "top3": 0.8,
+     "count": 25,
+     "avgLevel": 446.4
+    },
+    {
+     "id": "1461",
+     "first": 0.48,
+     "top3": 0.8,
+     "count": 25,
+     "avgLevel": 471.84
+    },
+    {
+     "id": "1671",
+     "first": 0.48,
+     "top3": 0.8,
+     "count": 25,
+     "avgLevel": 466.56
+    },
+    {
+     "id": "1761",
+     "first": 0.48,
+     "top3": 0.8,
+     "count": 25,
+     "avgLevel": 352.44
+    },
+    {
+     "id": "1861",
+     "first": 0.48,
+     "top3": 0.8,
+     "count": 25,
+     "avgLevel": 7.32
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1761",
+     "itemId": "643402",
+     "first": 0.4615,
+     "count": 13
+    },
+    {
+     "heroId": "1761",
+     "itemId": "643802",
+     "first": 0.3636,
+     "count": 11
+    },
+    {
+     "heroId": "1761",
+     "itemId": "643208",
+     "first": 0.4286,
+     "count": 7
+    },
+    {
+     "heroId": "1761",
+     "itemId": "643803",
+     "first": 0.75,
+     "count": 4
+    },
+    {
+     "heroId": "1761",
+     "itemId": "643105",
+     "first": 1,
+     "count": 2
+    },
+    {
+     "heroId": "1761",
+     "itemId": "643207",
+     "first": 0.5,
+     "count": 2
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "643208",
+      "643402",
+      "643802"
+     ],
+     "first": 0.25,
+     "count": 4
+    },
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "641010",
+      "643402",
+      "643705"
+     ],
+     "first": 1,
+     "count": 1
+    },
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "643105",
+      "643207",
+      "643402"
+     ],
+     "first": 1,
+     "count": 1
+    },
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "643105",
+      "643402",
+      "643802"
+     ],
+     "first": 1,
+     "count": 1
+    },
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "643202",
+      "643208",
+      "643803"
+     ],
+     "first": 1,
+     "count": 1
+    },
+    {
+     "heroId": "1761",
+     "itemIds": [
+      "643208",
+      "643404",
+      "643803"
+     ],
+     "first": 1,
+     "count": 1
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 1,
+     "avgPlacement1": 4,
+     "count2": 4,
+     "avgPlacement2": 1.5,
+     "count3": 20,
+     "avgPlacement3": 2.2,
+     "count": 25
+    },
+    {
+     "heroId": "5011",
+     "count1": 12,
+     "avgPlacement1": 2.0833,
+     "count2": 6,
+     "avgPlacement2": 1.3333,
+     "count": 18
+    },
+    {
+     "heroId": "5641",
+     "count1": 16,
+     "avgPlacement1": 2.3125,
+     "count2": 1,
+     "avgPlacement2": 1,
+     "count": 17
+    },
+    {
+     "heroId": "1751",
+     "count1": 1,
+     "avgPlacement1": 2,
+     "count2": 4,
+     "avgPlacement2": 2,
+     "count3": 11,
+     "avgPlacement3": 2.2727,
+     "count": 16
+    },
+    {
+     "heroId": "5111",
+     "count1": 13,
+     "avgPlacement1": 2,
+     "count2": 2,
+     "avgPlacement2": 3,
+     "count": 15
+    },
+    {
+     "heroId": "5631",
+     "count1": 12,
+     "avgPlacement1": 2.3333,
+     "count2": 1,
+     "avgPlacement2": 1,
+     "count3": 2,
+     "avgPlacement3": 1,
+     "count": 15
+    },
+    {
+     "heroId": "5051",
+     "count1": 6,
+     "avgPlacement1": 1.8333,
+     "count2": 8,
+     "avgPlacement2": 2.125,
+     "count3": 1,
+     "avgPlacement3": 6,
+     "count": 15
+    },
+    {
+     "heroId": "1141",
+     "count1": 13,
+     "avgPlacement1": 1.9231,
+     "count2": 1,
+     "avgPlacement2": 1,
+     "count": 14
+    }
+   ]
+  },
+  "镜绝活": {
+   "heroes": [
+    "孙悟空",
+    "露娜",
+    "阿轲",
+    "周瑜",
+    "甄姬",
+    "小乔"
+   ],
+   "base": {
+    "count": 1883,
+    "avgPlacement": 4.5289,
+    "firstRate": 0.1211,
+    "top3Rate": 0.2353
+   },
+   "total": 228,
+   "topHeroes": [
+    {
+     "id": "1061",
+     "first": 0.1211,
+     "top3": 0.2353,
+     "count": 1883,
+     "avgLevel": 144.5019
+    },
+    {
+     "id": "1161",
+     "first": 0.1211,
+     "top3": 0.2353,
+     "count": 1883,
+     "avgLevel": 262.6054
+    },
+    {
+     "id": "1241",
+     "first": 0.1211,
+     "top3": 0.2353,
+     "count": 1883,
+     "avgLevel": 162.7042
+    },
+    {
+     "id": "1271",
+     "first": 0.1211,
+     "top3": 0.2353,
+     "count": 1883,
+     "avgLevel": 161.5072
+    },
+    {
+     "id": "1461",
+     "first": 0.1211,
+     "top3": 0.2353,
+     "count": 1883,
+     "avgLevel": 181.137
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1671",
+     "itemId": "643103",
+     "first": 0.169,
+     "count": 775
+    },
+    {
+     "heroId": "1671",
+     "itemId": "641010",
+     "first": 0.1452,
+     "count": 613
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643703",
+     "first": 0.1562,
+     "count": 461
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643803",
+     "first": 0.1861,
+     "count": 446
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643404",
+     "first": 0.1547,
+     "count": 433
+    },
+    {
+     "heroId": "1671",
+     "itemId": "643304",
+     "first": 0.1493,
+     "count": 355
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "643103",
+      "643404",
+      "643803"
+     ],
+     "first": 0.3696,
+     "count": 46
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643803"
+     ],
+     "first": 0.1951,
+     "count": 41
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643404"
+     ],
+     "first": 0.225,
+     "count": 40
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643703"
+     ],
+     "first": 0.3,
+     "count": 40
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "641010",
+      "643103",
+      "643304"
+     ],
+     "first": 0.1667,
+     "count": 36
+    },
+    {
+     "heroId": "1671",
+     "itemIds": [
+      "643103",
+      "643703",
+      "643803"
+     ],
+     "first": 0.1875,
+     "count": 32
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 141,
+     "avgPlacement1": 3.539,
+     "count2": 440,
+     "avgPlacement2": 4.2955,
+     "count3": 1284,
+     "avgPlacement3": 4.7453,
+     "count": 1865
+    },
+    {
+     "heroId": "1231",
+     "count1": 923,
+     "avgPlacement1": 4.6284,
+     "count2": 325,
+     "avgPlacement2": 4.9723,
+     "count3": 45,
+     "avgPlacement3": 5.1111,
+     "count": 1293
+    },
+    {
+     "heroId": "5051",
+     "count1": 490,
+     "avgPlacement1": 4.3551,
+     "count2": 444,
+     "avgPlacement2": 4.6779,
+     "count3": 217,
+     "avgPlacement3": 4.9862,
+     "count": 1151
+    },
+    {
+     "heroId": "1751",
+     "count1": 210,
+     "avgPlacement1": 3.7429,
+     "count2": 356,
+     "avgPlacement2": 4.5084,
+     "count3": 522,
+     "avgPlacement3": 4.9981,
+     "count": 1088
+    },
+    {
+     "heroId": "1461",
+     "count1": 765,
+     "avgPlacement1": 4.7137,
+     "count2": 250,
+     "avgPlacement2": 4.836,
+     "count3": 39,
+     "avgPlacement3": 4.9744,
+     "count": 1054
+    },
+    {
+     "heroId": "5011",
+     "count1": 818,
+     "avgPlacement1": 4.5844,
+     "count2": 207,
+     "avgPlacement2": 4.43,
+     "count3": 20,
+     "avgPlacement3": 4.8,
+     "count": 1045
+    },
+    {
+     "heroId": "1411",
+     "count1": 883,
+     "avgPlacement1": 4.7067,
+     "count2": 125,
+     "avgPlacement2": 4.744,
+     "count3": 3,
+     "avgPlacement3": 4,
+     "count": 1011
+    },
+    {
+     "heroId": "1481",
+     "count1": 748,
+     "avgPlacement1": 4.5588,
+     "count2": 228,
+     "avgPlacement2": 4.3728,
+     "count3": 33,
+     "avgPlacement3": 4.5152,
+     "count": 1009
+    }
+   ]
+  },
+  "露娜孙悟空核心": {
+   "heroes": [
+    "露娜",
+    "孙悟空"
+   ],
+   "base": {
+    "count": 7185,
+    "avgPlacement": 3.5215,
+    "firstRate": 0.2452,
+    "top3Rate": 0.4803
+   },
+   "total": 1762,
+   "topHeroes": [
+    {
+     "id": "1461",
+     "first": 0.2452,
+     "top3": 0.4803,
+     "count": 7185,
+     "avgLevel": 320.569
+    },
+    {
+     "id": "1671",
+     "first": 0.2452,
+     "top3": 0.4803,
+     "count": 7185,
+     "avgLevel": 373.7383
+    },
+    {
+     "id": "1241",
+     "first": 0.2759,
+     "top3": 0.5094,
+     "count": 4998,
+     "avgLevel": 317.6192
+    },
+    {
+     "id": "1281",
+     "first": 0.1575,
+     "top3": 0.324,
+     "count": 4482,
+     "avgLevel": 197.247
+    },
+    {
+     "id": "1271",
+     "first": 0.1552,
+     "top3": 0.3189,
+     "count": 4337,
+     "avgLevel": 193.0696
+    }
+   ],
+   "eqRec": [
+    {
+     "heroId": "1461",
+     "itemId": "643705",
+     "first": 0.369,
+     "count": 3133
+    },
+    {
+     "heroId": "1461",
+     "itemId": "643802",
+     "first": 0.3685,
+     "count": 2548
+    },
+    {
+     "heroId": "1461",
+     "itemId": "643402",
+     "first": 0.3053,
+     "count": 1641
+    },
+    {
+     "heroId": "1461",
+     "itemId": "643803",
+     "first": 0.3645,
+     "count": 878
+    },
+    {
+     "heroId": "1461",
+     "itemId": "643202",
+     "first": 0.2869,
+     "count": 739
+    },
+    {
+     "heroId": "1461",
+     "itemId": "643207",
+     "first": 0.2716,
+     "count": 578
+    }
+   ],
+   "threeBuilds": [
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643402",
+      "643705",
+      "643802"
+     ],
+     "first": 0.3931,
+     "count": 379
+    },
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643705",
+      "643802",
+      "643803"
+     ],
+     "first": 0.4734,
+     "count": 188
+    },
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643207",
+      "643705",
+      "643802"
+     ],
+     "first": 0.4234,
+     "count": 137
+    },
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643208",
+      "643705",
+      "643802"
+     ],
+     "first": 0.395,
+     "count": 119
+    },
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643105",
+      "643705",
+      "643802"
+     ],
+     "first": 0.4118,
+     "count": 102
+    },
+    {
+     "heroId": "1461",
+     "itemIds": [
+      "643202",
+      "643705",
+      "643802"
+     ],
+     "first": 0.4086,
+     "count": 93
+    }
+   ],
+   "counters": [
+    {
+     "heroId": "1861",
+     "count1": 511,
+     "avgPlacement1": 2.9589,
+     "count2": 1737,
+     "avgPlacement2": 3.2879,
+     "count3": 4865,
+     "avgPlacement3": 3.6789,
+     "count": 7113
+    },
+    {
+     "heroId": "1231",
+     "count1": 3333,
+     "avgPlacement1": 3.5914,
+     "count2": 1222,
+     "avgPlacement2": 3.9002,
+     "count3": 180,
+     "avgPlacement3": 3.9833,
+     "count": 4735
+    },
+    {
+     "heroId": "5051",
+     "count1": 1974,
+     "avgPlacement1": 3.4103,
+     "count2": 1791,
+     "avgPlacement2": 3.5941,
+     "count3": 833,
+     "avgPlacement3": 3.6339,
+     "count": 4598
+    },
+    {
+     "heroId": "1751",
+     "count1": 732,
+     "avgPlacement1": 3.1407,
+     "count2": 1451,
+     "avgPlacement2": 3.4356,
+     "count3": 2135,
+     "avgPlacement3": 3.8534,
+     "count": 4318
+    },
+    {
+     "heroId": "1461",
+     "count1": 2894,
+     "avgPlacement1": 3.65,
+     "count2": 888,
+     "avgPlacement2": 3.9369,
+     "count3": 154,
+     "avgPlacement3": 4.1429,
+     "count": 3936
+    },
+    {
+     "heroId": "1411",
+     "count1": 3257,
+     "avgPlacement1": 3.6395,
+     "count2": 602,
+     "avgPlacement2": 3.6645,
+     "count3": 29,
+     "avgPlacement3": 2.6897,
+     "count": 3888
+    },
+    {
+     "heroId": "5011",
+     "count1": 3005,
+     "avgPlacement1": 3.5398,
+     "count2": 770,
+     "avgPlacement2": 3.4857,
+     "count3": 74,
+     "avgPlacement3": 3.473,
+     "count": 3849
+    },
+    {
+     "heroId": "1481",
+     "count1": 2839,
+     "avgPlacement1": 3.5886,
+     "count2": 843,
+     "avgPlacement2": 3.4342,
+     "count3": 119,
+     "avgPlacement3": 3.2353,
+     "count": 3801
+    }
+   ]
+  }
+ },
+ "commanders": {
+  "镜": {
+   "base": {
+    "count": 22257,
+    "avgPlacement": 3.3612,
+    "firstRate": 0.2325,
+    "top3Rate": 0.5304
+   },
+   "heroes": [
+    {
+     "id": "1411",
+     "count": 14800,
+     "avgPlacement": 3.2561,
+     "firstRate": 0.2626,
+     "top3Rate": 0.5516,
+     "avgLevel": 338.9465
+    },
+    {
+     "id": "1231",
+     "count": 12273,
+     "avgPlacement": 2.6077,
+     "firstRate": 0.3431,
+     "top3Rate": 0.7105,
+     "avgLevel": 457.6687
+    },
+    {
+     "id": "1861",
+     "count": 12154,
+     "avgPlacement": 2.5777,
+     "firstRate": 0.3403,
+     "top3Rate": 0.7252,
+     "avgLevel": 30.8805
+    },
+    {
+     "id": "1281",
+     "count": 10615,
+     "avgPlacement": 3.9795,
+     "firstRate": 0.1599,
+     "top3Rate": 0.371,
+     "avgLevel": 208.6345
+    },
+    {
+     "id": "1841",
+     "count": 9825,
+     "avgPlacement": 3.7682,
+     "firstRate": 0.1924,
+     "top3Rate": 0.4231,
+     "avgLevel": 247.4011
+    },
+    {
+     "id": "1271",
+     "count": 9581,
+     "avgPlacement": 3.8982,
+     "firstRate": 0.1679,
+     "top3Rate": 0.387,
+     "avgLevel": 209.1561
+    },
+    {
+     "id": "1061",
+     "count": 8107,
+     "avgPlacement": 4.2421,
+     "firstRate": 0.1259,
+     "top3Rate": 0.3002,
+     "avgLevel": 160.3367
+    },
+    {
+     "id": "1901",
+     "count": 7818,
+     "avgPlacement": 2.8526,
+     "firstRate": 0.3232,
+     "top3Rate": 0.648,
+     "avgLevel": 436.2873
+    }
+   ],
+   "talents": [
+    {
+     "id": "7073",
+     "count": 16704,
+     "avgPlacement": 3.0713,
+     "firstRate": 0.2738,
+     "top3Rate": 0.595,
+     "cardType": "effect"
+    },
+    {
+     "id": "7074",
+     "count": 16672,
+     "avgPlacement": 3.0273,
+     "firstRate": 0.2766,
+     "top3Rate": 0.6088,
+     "cardType": "effect"
+    },
+    {
+     "id": "7083",
+     "count": 15838,
+     "avgPlacement": 2.8109,
+     "firstRate": 0.306,
+     "top3Rate": 0.659,
+     "cardType": "effect"
+    },
+    {
+     "id": "7081",
+     "count": 15654,
+     "avgPlacement": 2.9298,
+     "firstRate": 0.288,
+     "top3Rate": 0.6323,
+     "cardType": "effect"
+    },
+    {
+     "id": "7079",
+     "count": 13991,
+     "avgPlacement": 2.7363,
+     "firstRate": 0.3216,
+     "top3Rate": 0.6771,
+     "cardType": "effect"
+    },
+    {
+     "id": "7515",
+     "count": 13535,
+     "avgPlacement": 2.9702,
+     "firstRate": 0.2917,
+     "top3Rate": 0.6208,
+     "cardType": "effect"
+    }
+   ]
+  },
+  "孙小宾": {
+   "base": {
+    "count": 5187,
+    "avgPlacement": 3.7735,
+    "firstRate": 0.2159,
+    "top3Rate": 0.4322
+   },
+   "heroes": [
+    {
+     "id": "1671",
+     "count": 3600,
+     "avgPlacement": 3.7422,
+     "firstRate": 0.2397,
+     "top3Rate": 0.4358,
+     "avgLevel": 354.3533
+    },
+    {
+     "id": "1461",
+     "count": 3357,
+     "avgPlacement": 3.3247,
+     "firstRate": 0.2887,
+     "top3Rate": 0.5305,
+     "avgLevel": 355.9357
+    },
+    {
+     "id": "1241",
+     "count": 3084,
+     "avgPlacement": 3.5182,
+     "firstRate": 0.2659,
+     "top3Rate": 0.4867,
+     "avgLevel": 302.9407
+    },
+    {
+     "id": "1281",
+     "count": 2819,
+     "avgPlacement": 4.585,
+     "firstRate": 0.1142,
+     "top3Rate": 0.2324,
+     "avgLevel": 152.2522
+    },
+    {
+     "id": "1271",
+     "count": 2706,
+     "avgPlacement": 4.5251,
+     "firstRate": 0.119,
+     "top3Rate": 0.2446,
+     "avgLevel": 158.7166
+    },
+    {
+     "id": "1061",
+     "count": 2440,
+     "avgPlacement": 4.8291,
+     "firstRate": 0.0799,
+     "top3Rate": 0.1709,
+     "avgLevel": 118.5299
+    },
+    {
+     "id": "1861",
+     "count": 2343,
+     "avgPlacement": 2.5361,
+     "firstRate": 0.3837,
+     "top3Rate": 0.7324,
+     "avgLevel": 28.4477
+    },
+    {
+     "id": "1231",
+     "count": 1878,
+     "avgPlacement": 2.3536,
+     "firstRate": 0.426,
+     "top3Rate": 0.7668,
+     "avgLevel": 424.4909
+    }
+   ],
+   "talents": [
+    {
+     "id": "7074",
+     "count": 3836,
+     "avgPlacement": 3.3525,
+     "firstRate": 0.2735,
+     "top3Rate": 0.5255,
+     "cardType": "effect"
+    },
+    {
+     "id": "663805",
+     "count": 3794,
+     "avgPlacement": 3.1608,
+     "firstRate": 0.2939,
+     "top3Rate": 0.5677,
+     "cardType": "commander_skill",
+     "commanderId": "38"
+    },
+    {
+     "id": "7073",
+     "count": 3613,
+     "avgPlacement": 3.3288,
+     "firstRate": 0.2795,
+     "top3Rate": 0.5309,
+     "cardType": "effect"
+    },
+    {
+     "id": "7079",
+     "count": 3559,
+     "avgPlacement": 3.1158,
+     "firstRate": 0.3068,
+     "top3Rate": 0.5836,
+     "cardType": "effect"
+    },
+    {
+     "id": "7515",
+     "count": 3409,
+     "avgPlacement": 3.2842,
+     "firstRate": 0.2875,
+     "top3Rate": 0.5436,
+     "cardType": "effect"
+    },
+    {
+     "id": "7032",
+     "count": 3316,
+     "avgPlacement": 3.1963,
+     "firstRate": 0.285,
+     "top3Rate": 0.5669,
+     "cardType": "effect"
+    }
+   ]
+  }
+ }
+}
