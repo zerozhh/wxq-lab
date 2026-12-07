@@ -1,0 +1,18 @@
+{
+ "source": "api.datatft.com/wzwxq（万象棋大数据 datawxq.com 公开接口，scripts/fetch-meta.mjs 实测拉取）",
+ "verified": true,
+ "fetchedAt": "2026-12-07T09:04:05.752Z",
+ "windowDays": 7,
+ "sampleGames": 364880,
+ "dataAsOf": 1796630400000,
+ "trendFrom": 1796025600000,
+ "patch": {
+  "value": "v261119",
+  "label": "v1.11.1",
+  "since": "2026-11-19"
+ },
+ "patchFromCache": false,
+ "note": null,
+ "rankingSignature": "3c58a4a37d1a56f66a4f696ef618f50efc1450d1",
+ "identicalDays": 1
+}
